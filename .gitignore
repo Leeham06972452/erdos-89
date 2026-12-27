@@ -1,0 +1,13 @@
+/.lake/
+/proofwork/
+*.olean
+*.olean.*
+*.ilean
+*.trace
+__pycache__/
+*.pyc
+paper/*.aux
+paper/*.log
+paper/*.out
+paper/*.toc
+paper/*.synctex.gz
