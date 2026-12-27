@@ -7,18 +7,18 @@ How few different distances can $n$ points in the Euclidean plane determine?
 
 **Theorem 1.1.** There is an absolute constant $c>0$ such that every set $P$ of $n\ge 2$ distinct points in the plane satisfies
 
-$$
-D(P) = \left|\left\{ \lVert x-y\rVert_2 : x,y\in P,\ x\ne y \right\}\right|
-\ \ge\ c\,\frac{n}{\sqrt{\log n}}.
-$$
+```math
+D(P) = \bigl\lvert \bigl\lbrace \lVert x-y\rVert_2 \mid x,y\in P,\quad x\ne y \bigr\rbrace \bigr\rvert
+\ge \frac{c n}{\sqrt{\log n}}.
+```
 
 Each positive length counts once, regardless of how many pairs realise it. The logarithm is natural. The constant is uniform in both $n$ and $P$.
 
 The Lean formalisation also combines this bound with the square-grid construction. For the minimum $D(n)$ over all $n$-point sets, this gives
 
-$$
-D(n) = \Theta\!\left(\frac{n}{\sqrt{\log n}}\right).
-$$
+```math
+D(n) = \Theta\left(\frac{n}{\sqrt{\log n}}\right).
+```
 
 ## What Lean checks
 
