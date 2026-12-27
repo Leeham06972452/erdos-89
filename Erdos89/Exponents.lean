@@ -106,7 +106,7 @@ theorem Compatible.unique (hi : Compatible τ E J Y I) (hi' : Compatible τ E J 
       omega
   · by_cases hd : p.asIdeal ∣ J.val
     · exact hs p (mem_union_left _ (mem_large.mpr ⟨lt_of_not_ge hp,hd⟩))
-    have hz : ord p J.val = 0 := multiplicity_eq_zero.mpr hd
+    have hz : ord p J.val = 0 := multiplicity_eq_zero_of_not_dvd hd
     omega
 
 def possibilities (K : Type) [Field K] [NumberField K] (m E : ℕ) :=

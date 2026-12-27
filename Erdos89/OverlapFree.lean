@@ -268,12 +268,13 @@ variable {p₀ q₀ : Place F.K} {T₀ S₀ W₀ : Finset (Place F.K)}
 theorem ord_prime (p q : Place L₀) :
     ord p q.asIdeal = if p = q then 1 else 0 := by
   by_cases h : p = q
-  · rw [if_pos h,h,ord,multiplicity_self]
-  rw [if_neg h,ord,multiplicity_eq_zero]
+  · rw [if_pos h,h,ord,multiplicity_self (FiniteMultiplicity.of_prime_left q.prime q.prime.ne_zero)]
+  rw [if_neg h,ord]
+  apply multiplicity_eq_zero_of_not_dvd
   exact fun hd => p.prime.not_isUnit ((p.isCoprime_of_ne q h).isUnit_of_dvd hd)
 
 theorem ord_one (p : Place L₀) : ord p 1 = 0 :=
-  multiplicity_eq_zero.mpr fun h => p.prime.not_isUnit (isUnit_of_dvd_one h)
+  multiplicity_eq_zero_of_not_dvd fun h => p.prime.not_isUnit (isUnit_of_dvd_one h)
 
 theorem ord_pow {I : Ideal (𝓞 L₀)} (hi : I ≠ 0) (p : Place L₀) (n : ℕ) :
     ord p (I ^ n) = n * ord p I := by

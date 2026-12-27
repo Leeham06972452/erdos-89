@@ -126,8 +126,9 @@ theorem mul_preserves (c : K) (hc : c ≠ 0) :
       inv_mul_cancel₀ hn.ne']
   have hs : MeasurePreserving (fun x : K => ‖c‖ • x)
       (ENNReal.ofReal (‖c‖^dim K) • volume) volume := by
-    refine ⟨by fun_prop,?_⟩
-    rw [Measure.map_smul,Measure.map_addHaar_smul _ hn.ne',abs_of_pos (by positivity),
+    have hm : Measurable (fun x : K => ‖c‖ • x) := by fun_prop
+    refine ⟨hm,?_⟩
+    rw [Measure.map_smul _ hm.aemeasurable,Measure.map_addHaar_smul _ hn.ne',abs_of_pos (by positivity),
       smul_smul,← ENNReal.ofReal_mul (by positivity),mul_inv_cancel₀ (by positivity),
       ENNReal.ofReal_one,one_smul]
   have he : (fun x : K => c*x) = (fun x : K => ‖c‖ • x) ∘ (fun x => d*x) := by
@@ -295,7 +296,7 @@ theorem weighted_map {E : Type*} [MeasurableSpace E] {X : Ω → E} {f : Ω → 
   have he := Measure.setLIntegral_condKernel (ρ:=ρ) (hf.comp measurable_snd) hs
     MeasurableSet.univ
   simp only [Measure.restrict_univ,Function.comp_apply] at he
-  have hρ : ρ.fst = m.map X := Measure.fst_map_prodMk measurable_id
+  have hρ : ρ.fst = m.map X := Measure.fst_map_prodMk hX measurable_id
   rw [hρ] at he
   change _ = ∫⁻ z in s, ∫⁻ a, f a ∂ρ.condKernel z ∂m.map X
   rw [he]

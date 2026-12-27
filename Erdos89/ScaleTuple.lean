@@ -337,7 +337,6 @@ theorem root_eval {K : Type} [Field K] (σ : K →+* ℂ) {z : K} (hz : σ z = a
   rw [hom_eval₂,map_zero] at hh
   convert hh using 2
   exact Subsingleton.elim _ _
-  rfl
 
 theorem Root_clear (h : Root a H) :
     ∃ m : ℕ, 0 < m ∧ (m:ℝ) ≤ H ∧ IsIntegral ℤ ((m:ℂ) * a) := by

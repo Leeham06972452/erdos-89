@@ -37,7 +37,7 @@ def Supported (P₀ : Finset (Place L₀)) (I : Ideal (𝓞 L₀)) : Prop :=
   I ≠ 0 ∧ ∀ p : Place L₀, p.asIdeal ∣ I → p ∈ P₀
 
 theorem Supported.vanish (hi : Supported P₀ I) (hp : p₀ ∉ P₀) :
-    ord p₀ I = 0 := multiplicity_eq_zero.mpr (mt (hi.2 _) hp)
+    ord p₀ I = 0 := multiplicity_eq_zero_of_not_dvd (mt (hi.2 _) hp)
 
 theorem Supported.fact (hi : Supported P₀ I) : ∏ p ∈ P₀, p.asIdeal ^ ord p I = I := by
   refine Eq.trans (finprod_eq_prod_of_mulSupport_subset _ ?_).symm

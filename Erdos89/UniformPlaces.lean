@@ -364,8 +364,7 @@ theorem region_first (C : ℝ) (hc : 1 ≤ C) (hC : SparseCount C) :
   unfold Local.scale big
   rw [log_exp]
   convert mul_lt_mul_of_pos_left he (by positivity : 0 < (P.card:ℝ)^3) using 1
-  · rfl
-  · ring
+  ring
 end Erdos89.Growth
 
 end

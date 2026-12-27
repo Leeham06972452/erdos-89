@@ -64,7 +64,8 @@ theorem part_smooth (Y : ℝ) (I : Ideal (𝓞 L₀)) : smooth Y (part Y I).val 
   intro p hp
   by_contra h
   have hz : ord p (part Y I).val = 0 := by rw [part_ord,if_neg (mt below_iff.mpr h)]
-  exact multiplicity_eq_zero.mp hz hp
+  have hfin := FiniteMultiplicity.of_prime_left p.prime (nonZeroDivisors.ne_zero (part Y I).property)
+  exact (multiplicity_eq_zero hfin).mp hz hp
 
 theorem coprime_places {p q : Place L₀} (hp : p ≠ q) : IsCoprime p.asIdeal q.asIdeal :=
   Ideal.isCoprime_iff_sup_eq.mpr (p.isMaximal.coprime_of_ne q.isMaximal
@@ -96,7 +97,7 @@ theorem smooth.divisor (hs : smooth Y I) (hy : 0 ≤ Y) (hz : 0 < Z) (hb : Z ≤
       by_contra! hu
       have h : logN I = 0 := by
         rw [(hs : Supported _ _).cost]
-        exact sum_eq_zero fun p hp => by rw [ord,multiplicity_eq_zero.mpr (hu p hp)]; simp
+        exact sum_eq_zero fun p hp => by rw [ord,multiplicity_eq_zero_of_not_dvd (hu p hp)]; simp
       linarith
     obtain ⟨p,hp,J,hj⟩ := hd
     have hdiv : J ∣ I := hj.symm ▸ dvd_mul_left J p.asIdeal

@@ -45,7 +45,7 @@ theorem Below.map (h : Below l m n) {f : ι → X → Y} (hf : ∀ i, Measurable
 
 theorem map_prob (h : IsProbabilityMeasure μ) {f : X → Y} (hf : Measurable f) :
     IsProbabilityMeasure (μ.map f) :=
-  (ProbabilityMeasure.map (⟨μ,h⟩ : ProbabilityMeasure X) hf.aemeasurable).2
+  ⟨by rw [Measure.map_apply hf MeasurableSet.univ, Set.preimage_univ, h.measure_univ]⟩
 
 variable [TopologicalSpace X] [OpensMeasurableSpace X]
     [TopologicalSpace Y] [OpensMeasurableSpace Y]
