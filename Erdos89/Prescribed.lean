@@ -1,4 +1,8 @@
-import Erdos89.FreePartners
+module
+
+public import Erdos89.FreePartners
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

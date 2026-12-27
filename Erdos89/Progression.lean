@@ -1,4 +1,8 @@
-import Erdos89.Phase
+module
+
+public import Erdos89.Phase
+
+@[expose] public section
 
 /-!
 # Proper symmetric coset progressions

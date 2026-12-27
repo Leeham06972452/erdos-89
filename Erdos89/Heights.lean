@@ -1,4 +1,8 @@
-import Erdos89.RegularGrid
+module
+
+public import Erdos89.RegularGrid
+
+@[expose] public section
 
 /-!
 # Intermediate exponential scales

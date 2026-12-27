@@ -1,4 +1,8 @@
-import Erdos89.RichProjection
+module
+
+public import Erdos89.RichProjection
+
+@[expose] public section
 
 /-!
 # One common set detecting all the rows

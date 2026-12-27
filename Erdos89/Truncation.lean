@@ -1,4 +1,8 @@
-import Erdos89.SievePoly
+module
+
+public import Erdos89.SievePoly
+
+@[expose] public section
 
 /-!
 # Centered truncation on one block
@@ -73,7 +77,7 @@ theorem truncSum_error {s : Finset ι} {a b t : ι → ℝ}
     rcases Nat.eq_zero_or_pos k with rfl|hk
     · simp only [truncSum,layer,not_lt_zero,if_false,sum_const_zero,
         powersetCard_zero,sum_singleton,prod_empty,sub_zero,mul_one,Finset.abs_prod]
-      exact prod_le_prod (fun _ _ => abs_nonneg _) h
+      exact prod_le_prod₀ (fun _ _ => abs_nonneg _) h
     obtain ⟨k,rfl⟩ := Nat.exists_eq_succ_of_ne_zero hk.ne'
     have ha' : ∀ j ∈ s, |a j| ≤ b j := fun j hj => ha j (mem_insert_of_mem hj)
     have ht' : ∀ j ∈ s, 0 ≤ t j := fun j hj => ht j (mem_insert_of_mem hj)

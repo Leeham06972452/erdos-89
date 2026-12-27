@@ -1,4 +1,8 @@
-import Erdos89.GraphLaw
+module
+
+public import Erdos89.GraphLaw
+
+@[expose] public section
 
 /-!
 # The density in a fiber of a finite measure

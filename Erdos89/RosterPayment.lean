@@ -1,4 +1,8 @@
-import Erdos89.TwoDirections
+module
+
+public import Erdos89.TwoDirections
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter
@@ -218,7 +222,7 @@ theorem count_support {I : Ideal (𝓞 L₀)} (hn : 0 < Ideal.absNorm I)
     unfold primeSize
     exact_mod_cast Nat.le_of_dvd hn (support_product h)
   rw [← exp_le_exp, exp_nat_mul, exp_log (by exact_mod_cast hn), ← prod_const]
-  exact (prod_le_prod (fun _ _ => (exp_pos _).le) hb).trans he
+  exact (prod_le_prod₀ (fun _ _ => (exp_pos _).le) hb).trans he
 
 theorem int_count (hn : 0 < n)
     (h : ∀ p ∈ I₀, val p (n:L₀) < 1) (hb : ∀ p ∈ I₀, exp b ≤ primeSize p) :

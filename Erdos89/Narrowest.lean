@@ -1,4 +1,8 @@
-import Erdos89.LinearRows
+module
+
+public import Erdos89.LinearRows
+
+@[expose] public section
 
 /-!
 # Minimum width with a prescribed last coefficient

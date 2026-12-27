@@ -1,4 +1,8 @@
-import Erdos89.FiniteGap
+module
+
+public import Erdos89.FiniteGap
+
+@[expose] public section
 
 /-!
 # Integrating radial functions of a row by their level sets

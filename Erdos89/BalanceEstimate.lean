@@ -1,4 +1,8 @@
-import Erdos89.AngularLimit
+module
+
+public import Erdos89.AngularLimit
+
+@[expose] public section
 
 noncomputable section
 open MeasureTheory Filter Set Metric

@@ -1,4 +1,8 @@
-import Erdos89.SmallDoubling
+module
+
+public import Erdos89.SmallDoubling
+
+@[expose] public section
 
 /-!
 # Recovering exceptional segments from exceptional comparisons

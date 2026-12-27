@@ -1,5 +1,9 @@
-import Erdos89.Motions
-import Erdos89.External.GuthKatz
+module
+
+public import Erdos89.Motions
+public import Erdos89.External.GuthKatz
+
+@[expose] public section
 
 /-!
 # Rich direct motions

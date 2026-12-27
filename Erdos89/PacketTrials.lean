@@ -1,4 +1,8 @@
-import Erdos89.TrimRegime
+module
+
+public import Erdos89.TrimRegime
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter
@@ -462,7 +466,7 @@ theorem carrier_bound (hx : Whole F x H) (hn : x ≠ 0) :
     log (sizeI (carrierI F x)) ≤ F.degree * log H := by
   have he : sizeI (carrierI F x) ≤ H^F.degree := by
     rw [sizeI,carrierI_val (whole_in hx) hn,integral_norm]
-    refine (prod_le_prod (fun _ _ => norm_nonneg _) (fun σ _ => Lattice.mem_box.mp (reprZ_box hx) σ)).trans_eq ?_
+    refine (prod_le_prod₀ (fun _ _ => norm_nonneg _) (fun σ _ => Lattice.mem_box.mp (reprZ_box hx) σ)).trans_eq ?_
     rw [prod_const,card_univ,Embeddings.card,StableField.degree]
   exact (Real.log_le_log (sizeI_pos _) he).trans_eq (Real.log_pow _ _)
 

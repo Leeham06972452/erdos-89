@@ -1,4 +1,8 @@
-import Erdos89.OrbitGrid
+module
+
+public import Erdos89.OrbitGrid
+
+@[expose] public section
 
 noncomputable section
 open MeasureTheory Filter Set Metric

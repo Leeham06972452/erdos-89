@@ -1,5 +1,9 @@
-import Erdos89.LargeSieve
-import Erdos89.Euler
+module
+
+public import Erdos89.LargeSieve
+public import Erdos89.Euler
+
+@[expose] public section
 
 /-!
 # Counting displacements which avoid specified prime powers

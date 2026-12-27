@@ -1,4 +1,8 @@
-import Erdos89.CommonInteger
+module
+
+public import Erdos89.CommonInteger
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter
@@ -54,7 +58,7 @@ theorem rect_four {f : ι → ℤ} : f ∈ rect M 4 ↔ ∀ i, |(f i:ℝ)| ≤ 4
 theorem rect_size (h : 0 < j) :
     (rect M j).card ≤ j^Fintype.card ι * (sides M).card := by
   rw [rect, card_sides, card_sides, ← card_univ, ← prod_const, ← prod_mul_distrib]
-  refine prod_le_prod' fun i _ => ?_
+  refine prod_le_prod fun i _ => ?_
   rw [mul_add, mul_one, mul_left_comm j 2]
   exact Nat.add_le_add_left h _
 

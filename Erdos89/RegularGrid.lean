@@ -1,4 +1,8 @@
-import Erdos89.Pruning
+module
+
+public import Erdos89.Pruning
+
+@[expose] public section
 
 /-!
 # Grid extraction for a common system of motions

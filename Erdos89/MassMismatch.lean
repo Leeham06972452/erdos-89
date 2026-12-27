@@ -1,6 +1,10 @@
-import Erdos89.LowAndMiddle
+module
 
-import Erdos89.RichLines
+public import Erdos89.LowAndMiddle
+
+public import Erdos89.RichLines
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

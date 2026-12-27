@@ -1,4 +1,8 @@
-import Erdos89.RowBasis
+module
+
+public import Erdos89.RowBasis
+
+@[expose] public section
 
 /-!
 # Existence of an adapted frame

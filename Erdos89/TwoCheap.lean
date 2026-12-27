@@ -1,6 +1,10 @@
-import Erdos89.FullCut
-import Erdos89.GridLabels
-import Erdos89.CrossEnergy
+module
+
+public import Erdos89.FullCut
+public import Erdos89.GridLabels
+public import Erdos89.CrossEnergy
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

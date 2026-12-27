@@ -1,4 +1,8 @@
-import Erdos89.FarPairs
+module
+
+public import Erdos89.FarPairs
+
+@[expose] public section
 
 /-!
 # Small disks in the normalized coordinate

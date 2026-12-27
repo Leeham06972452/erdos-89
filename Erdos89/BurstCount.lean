@@ -1,4 +1,8 @@
-import Erdos89.DepthSelection
+module
+
+public import Erdos89.DepthSelection
+
+@[expose] public section
 
 noncomputable section
 open Finset Real
@@ -118,7 +122,7 @@ theorem joint_support (a : Bed P U V I F C H K Q Z) (h : Room K Z B)
     apply (Nat.cast_le.mpr (card_le_card hs)).trans
     rw [Fintype.card_piFinset,Nat.cast_prod,← card_univ,← prod_const]
     have := h.bpos
-    exact prod_le_prod (fun _ _ => Nat.cast_nonneg _) fun _ _ =>
+    exact prod_le_prod₀ (fun _ _ => Nat.cast_nonneg _) fun _ _ =>
       occupied_card a.nonempty _ (by positivity)
 
 theorem joint_wide (a : Bed P U V I F C H K Q Z) (h : Room K Z B)

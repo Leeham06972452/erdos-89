@@ -1,4 +1,8 @@
-import Erdos89.CountRotations
+module
+
+public import Erdos89.CountRotations
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

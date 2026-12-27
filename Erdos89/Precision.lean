@@ -1,4 +1,8 @@
-import Erdos89.SideScale
+module
+
+public import Erdos89.SideScale
+
+@[expose] public section
 
 /-!
 # Uniform precision range for slope estimates

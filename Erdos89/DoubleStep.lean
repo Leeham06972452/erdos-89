@@ -1,4 +1,8 @@
-import Erdos89.ForcedResidues
+module
+
+public import Erdos89.ForcedResidues
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

@@ -1,4 +1,8 @@
-import Erdos89.FourOrbit
+module
+
+public import Erdos89.FourOrbit
+
+@[expose] public section
 
 /-!
 # Embedding indices for each chosen orbit

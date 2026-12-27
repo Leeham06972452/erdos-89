@@ -1,4 +1,8 @@
-import Erdos89.GridTrial
+module
+
+public import Erdos89.GridTrial
+
+@[expose] public section
 
 noncomputable section
 open MeasureTheory Filter Set Metric

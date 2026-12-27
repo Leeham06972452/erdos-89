@@ -1,4 +1,8 @@
-import Erdos89.ProjectionCount
+module
+
+public import Erdos89.ProjectionCount
+
+@[expose] public section
 
 /-!
 # Selecting controlling rows without fixing a determinant

@@ -1,4 +1,8 @@
-import Erdos89.Coordinates
+module
+
+public import Erdos89.Coordinates
+
+@[expose] public section
 
 /-!
 # Regular segments for one normalized embedding

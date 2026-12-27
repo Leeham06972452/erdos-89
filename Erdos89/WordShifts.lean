@@ -1,4 +1,8 @@
-import Erdos89.Empirical
+module
+
+public import Erdos89.Empirical
+
+@[expose] public section
 
 /-!
 # A large family of shifts shared by accurate words

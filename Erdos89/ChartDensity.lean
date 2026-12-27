@@ -1,4 +1,8 @@
-import Erdos89.TerminalGrid
+module
+
+public import Erdos89.TerminalGrid
+
+@[expose] public section
 
 /-!
 # Tracking all the short words in a real chart

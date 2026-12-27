@@ -1,4 +1,8 @@
-import Erdos89.DifferenceOverlap
+module
+
+public import Erdos89.DifferenceOverlap
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter
@@ -102,7 +106,7 @@ theorem cofactor_bound {x : 𝓞 L₀} (hx : x ∈ Lattice.box L₀ H) (hH : 1 �
   refine mul_le_mul_of_nonneg_right ?_ (norm_nonneg _)
   calc
     _ ≤ ∏ _ ∈ univ.erase σ, H :=
-      prod_le_prod (fun _ _ => norm_nonneg _) fun τ _ => Lattice.mem_box.mp hx τ
+      prod_le_prod₀ (fun _ _ => norm_nonneg _) fun τ _ => Lattice.mem_box.mp hx τ
     _ ≤ _ := by
       rw [prod_const,card_erase_of_mem (mem_univ _),card_univ,Embeddings.card]
       exact pow_le_pow_right₀ hH (Nat.sub_le _ _)

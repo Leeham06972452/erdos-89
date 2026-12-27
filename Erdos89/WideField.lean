@@ -1,4 +1,8 @@
-import Erdos89.HeightPass
+module
+
+public import Erdos89.HeightPass
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter
@@ -259,7 +263,7 @@ theorem low_size (hZ : 0 ≤ Z) : ((sides (a.frozen Z)).card:ℝ) ≤ (5*exp Z)^
   rw [card_sides,Nat.cast_prod]
   have ht := one_le_exp_iff.mpr hZ
   rw [← card_univ,← prod_const]
-  apply prod_le_prod (fun _ _ => by positivity)
+  apply prod_le_prod₀ (fun _ _ => by positivity)
   intro i _
   unfold frozen
   split <;> push_cast <;> linarith
@@ -320,7 +324,7 @@ theorem wide (hZ : 0 ≤ Z) (h : (5*exp Z)^Fintype.card ι < (a.U.card:ℝ)) :
   by_contra! hn
   apply h.not_ge
   rw [← a.proper.size,card_sides,Nat.cast_prod,← card_univ,← prod_const]
-  refine prod_le_prod (fun _ _ => by positivity) ?_
+  refine prod_le_prod₀ (fun _ _ => by positivity) ?_
   intro i _
   push_cast
   linarith [hn i,one_le_exp_iff.mpr hZ]

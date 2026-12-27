@@ -1,4 +1,8 @@
-import Erdos89.RotationMass
+module
+
+public import Erdos89.RotationMass
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

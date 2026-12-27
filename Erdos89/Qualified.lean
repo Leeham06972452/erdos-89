@@ -1,4 +1,8 @@
-import Erdos89.Uncommon
+module
+
+public import Erdos89.Uncommon
+
+@[expose] public section
 
 /-!
 # Eligible comparisons for a pair of labeling systems

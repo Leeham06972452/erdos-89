@@ -1,4 +1,8 @@
-import Erdos89.Asymptotics
+module
+
+public import Erdos89.Asymptotics
+
+@[expose] public section
 
 /-!
 # The iteration in §1.2

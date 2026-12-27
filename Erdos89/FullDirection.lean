@@ -1,4 +1,8 @@
-import Erdos89.PureShift
+module
+
+public import Erdos89.PureShift
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

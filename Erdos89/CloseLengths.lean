@@ -1,4 +1,8 @@
-import Erdos89.RoundTone
+module
+
+public import Erdos89.RoundTone
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

@@ -1,4 +1,8 @@
-import Erdos89.ScalarTest
+module
+
+public import Erdos89.ScalarTest
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

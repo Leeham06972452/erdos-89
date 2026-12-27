@@ -1,4 +1,8 @@
-import Erdos89.OverlapFree
+module
+
+public import Erdos89.OverlapFree
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

@@ -1,4 +1,8 @@
-import Erdos89.LightPairs
+module
+
+public import Erdos89.LightPairs
+
+@[expose] public section
 
 /-!
 # A short list of scales for affine coordinates

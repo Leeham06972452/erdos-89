@@ -1,3 +1,5 @@
+module
+
 /-
 Adapted locally from lefttosolve2/open-math-agents, Apache-2.0, see LICENSE.
 Source revision a3c0a846f03c683d26c9a163a5392861cf84d3c1
@@ -5,12 +7,14 @@ proofs/Erdos89.erdos_89.variants.grid_upper_bound.lean
 Changes for this project: import the local distance definitions directly,
 use explicit Euclidean space notation and spell out the target proposition.
 -/
-import Erdos89.Basic
-import Mathlib.NumberTheory.LSeries.RiemannZeta
-import Mathlib.NumberTheory.LSeries.DirichletContinuation
-import Mathlib.NumberTheory.LegendreSymbol.ZModChar
-import Mathlib.NumberTheory.EulerProduct.DirichletLSeries
-import Mathlib.NumberTheory.Chebyshev
+public import Erdos89.Basic
+public import Mathlib.NumberTheory.LSeries.RiemannZeta
+public import Mathlib.NumberTheory.LSeries.DirichletContinuation
+public import Mathlib.NumberTheory.LegendreSymbol.ZModChar
+public import Mathlib.NumberTheory.EulerProduct.DirichletLSeries
+public import Mathlib.NumberTheory.Chebyshev
+
+@[expose] public section
 
 -- Credit: @JaviSoto
 -- Square-grid construction and the count of sums of two squares; see Erdős 604, #1826, #2086 and #2106.
@@ -525,7 +529,7 @@ lemma aec {s : ℝ} (hs : 1 < s) :
   rw [sq]
   apply le_of_tendsto_of_tendsto' (he.mul he) hright
   intro d
-  apply Finset.prod_le_prod
+  apply Finset.prod_le_prod₀
   · intro p _
     exact mul_self_nonneg (l p)
   · intro p _
@@ -657,7 +661,7 @@ lemma strip_injective {S : Finset ℕ} :
   subst n q
   rfl
 
-private noncomputable def aset (N : ℕ) := (range (N+1)).filter adm
+noncomputable def aset (N : ℕ) := (range (N+1)).filter adm
 
 lemma component_bound (N : ℕ) :
     ∑ n ∈ aset N, Real.log n ≤

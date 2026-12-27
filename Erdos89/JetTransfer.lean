@@ -1,4 +1,8 @@
-import Erdos89.WallRay
+module
+
+public import Erdos89.WallRay
+
+@[expose] public section
 
 noncomputable section
 open Finset Polynomial

@@ -1,4 +1,8 @@
-import Erdos89.GridAllowance
+module
+
+public import Erdos89.GridAllowance
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

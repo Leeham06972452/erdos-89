@@ -1,4 +1,8 @@
-import Erdos89.IdealCount
+module
+
+public import Erdos89.IdealCount
+
+@[expose] public section
 
 /-!
 # An elementary estimate for sums over prime ideals

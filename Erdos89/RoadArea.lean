@@ -1,4 +1,8 @@
-import Erdos89.Prescribed
+module
+
+public import Erdos89.Prescribed
+
+@[expose] public section
 
 noncomputable section
 open Finset Real
@@ -278,7 +282,7 @@ lemma label_bound (ho : O ⊆ I) (hn : O.card ≤ n) :
     (Fintype.card (∀ i : O × Bool, Res (ps i.1)):ℝ) ≤ B^(2*n) := by
   have := q.bp
   rw [Fintype.card_pi,Nat.cast_prod]
-  apply (Finset.prod_le_prod (g:=fun _ => B) (fun _ _ => Nat.cast_nonneg _) ?_).trans
+  apply (Finset.prod_le_prod₀ (g:=fun _ => B) (fun _ _ => Nat.cast_nonneg _) ?_).trans
   · rw [prod_const,card_univ,Fintype.card_prod,Fintype.card_bool,Fintype.card_coe]
     exact pow_le_pow_right₀ q.b1 (by omega)
   intro i hi

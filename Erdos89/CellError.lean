@@ -1,4 +1,8 @@
-import Erdos89.MeshTest
+module
+
+public import Erdos89.MeshTest
+
+@[expose] public section
 
 /-!
 # Small error on differences with identical grid labels

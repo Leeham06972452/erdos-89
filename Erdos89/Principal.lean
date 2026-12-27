@@ -1,5 +1,9 @@
-import Erdos89.Separation
-import Erdos89.Exchange
+module
+
+public import Erdos89.Separation
+public import Erdos89.Exchange
+
+@[expose] public section
 
 /-!
 # Principal ideals of separated displacements
@@ -43,7 +47,7 @@ theorem integral_norm (v : 𝓞 K) :
 theorem principal_bound {R : ℝ} {v : 𝓞 K} (h : v ∈ box K R) :
     (Ideal.absNorm (principal v) : ℝ) ≤ R ^ Module.finrank ℚ K := by
   rw [integral_norm]
-  apply (prod_le_prod (fun σ _ => norm_nonneg _) (fun σ _ => mem_box.mp h σ)).trans_eq
+  apply (prod_le_prod₀ (fun σ _ => norm_nonneg _) (fun σ _ => mem_box.mp h σ)).trans_eq
   rw [prod_const,card_univ,Embeddings.card]
 
 theorem few_generators {V : Finset (𝓞 K)} {R C ρ : ℝ} (hr : 0 < R)

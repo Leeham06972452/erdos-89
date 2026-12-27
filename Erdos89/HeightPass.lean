@@ -1,4 +1,8 @@
-import Erdos89.IntegralImage
+module
+
+public import Erdos89.IntegralImage
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

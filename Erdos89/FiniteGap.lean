@@ -1,4 +1,8 @@
-import Erdos89.CompactGap
+module
+
+public import Erdos89.CompactGap
+
+@[expose] public section
 
 /-!
 # Mixing general probability measures with finite weights

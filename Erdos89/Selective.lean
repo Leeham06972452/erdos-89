@@ -1,4 +1,8 @@
-import Erdos89.Dyadic
+module
+
+public import Erdos89.Dyadic
+
+@[expose] public section
 
 /-!
 # Second moments on a marked part of the match space

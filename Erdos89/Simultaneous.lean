@@ -1,4 +1,8 @@
-import Erdos89.Flag
+module
+
+public import Erdos89.Flag
+
+@[expose] public section
 
 /-!
 # Simultaneous affine coordinates, in intrinsic diameter form

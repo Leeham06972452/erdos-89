@@ -1,4 +1,8 @@
-import Erdos89.StripCut
+module
+
+public import Erdos89.StripCut
+
+@[expose] public section
 
 noncomputable section
 open MeasureTheory Set Real Filter

@@ -1,4 +1,8 @@
-import Erdos89.LargeElement
+module
+
+public import Erdos89.LargeElement
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

@@ -1,4 +1,8 @@
-import Erdos89.SharpIntegral
+module
+
+public import Erdos89.SharpIntegral
+
+@[expose] public section
 
 noncomputable section
 open MeasureTheory Filter Set Metric

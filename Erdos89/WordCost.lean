@@ -1,4 +1,8 @@
-import Erdos89.RowWords
+module
+
+public import Erdos89.RowWords
+
+@[expose] public section
 
 /-!
 # Width and covering budgets along a word

@@ -1,4 +1,8 @@
-import Erdos89.BadCells
+module
+
+public import Erdos89.BadCells
+
+@[expose] public section
 
 /-!
 # Uniform comparison cost for regularizing cells

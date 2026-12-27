@@ -1,4 +1,8 @@
-import Erdos89.PopulationBand
+module
+
+public import Erdos89.PopulationBand
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

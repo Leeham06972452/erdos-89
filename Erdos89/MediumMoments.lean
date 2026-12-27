@@ -1,4 +1,8 @@
-import Erdos89.WindowSpectrum
+module
+
+public import Erdos89.WindowSpectrum
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter NumberField

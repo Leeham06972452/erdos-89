@@ -1,4 +1,8 @@
-import Erdos89.Block
+module
+
+public import Erdos89.Block
+
+@[expose] public section
 
 /-!
 # A sieve of bounded logarithmic support

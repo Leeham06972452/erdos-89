@@ -1,4 +1,8 @@
-import Erdos89.PlaneCount
+module
+
+public import Erdos89.PlaneCount
+
+@[expose] public section
 
 noncomputable section
 open Finset MvPolynomial

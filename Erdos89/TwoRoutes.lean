@@ -1,4 +1,8 @@
-import Erdos89.SpreadResult
+module
+
+public import Erdos89.SpreadResult
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

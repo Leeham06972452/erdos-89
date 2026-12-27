@@ -1,4 +1,8 @@
-import Erdos89.Diameter
+module
+
+public import Erdos89.Diameter
+
+@[expose] public section
 
 /-!
 # The diameter estimate on a single scaled row

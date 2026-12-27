@@ -1,4 +1,8 @@
-import Erdos89.BinnedGap
+module
+
+public import Erdos89.BinnedGap
+
+@[expose] public section
 
 noncomputable section
 open MeasureTheory Filter Set Metric

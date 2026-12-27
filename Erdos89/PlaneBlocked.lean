@@ -1,4 +1,8 @@
-import Erdos89.WidePlane
+module
+
+public import Erdos89.WidePlane
+
+@[expose] public section
 
 noncomputable section
 open Finset Erdos89.Additive Real

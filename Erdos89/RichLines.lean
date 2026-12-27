@@ -1,4 +1,8 @@
-import Erdos89.Lift
+module
+
+public import Erdos89.Lift
+
+@[expose] public section
 
 /-!
 # A complex rich-line estimate for a graph

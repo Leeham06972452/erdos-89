@@ -1,4 +1,8 @@
-import Erdos89.LightBins
+module
+
+public import Erdos89.LightBins
+
+@[expose] public section
 
 /-!
 # Comparisons with logarithmic marks

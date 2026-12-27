@@ -1,4 +1,8 @@
-import Erdos89.DoubleDigit
+module
+
+public import Erdos89.DoubleDigit
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

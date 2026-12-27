@@ -1,4 +1,8 @@
-import Erdos89.ReferenceBudget
+module
+
+public import Erdos89.ReferenceBudget
+
+@[expose] public section
 
 noncomputable section
 open MeasureTheory Filter Set Metric
@@ -459,7 +463,7 @@ theorem intensity_nn (z : Output γ ι) (f : Panel γ ι) : 0 ≤ B.intensity z 
   Finset.prod_nonneg fun i _ => (B.get i _).weight_nn _ _
 
 theorem intensity_le (z : Output γ ι) (f : Panel γ ι) : B.intensity z f ≤ 1 :=
-  Finset.prod_le_one (fun i _ => (B.get i _).weight_nn _ _)
+  Finset.prod_le_one₀ (fun i _ => (B.get i _).weight_nn _ _)
     (fun i _ => (B.get i _).weight_le _ _)
 
 theorem response_nn (t : γ → K) (b : γ → Panel γ ι → Row K) (z : Output γ ι) :
@@ -502,7 +506,7 @@ theorem product_step {v a f : Panel γ ι} {t u : γ → K} (h : ∀ i, Coded D 
   have hs (i) := (B.get i (f+v)).step (h i) (D.first_mem.mp hv i)
     (lawPi_mem.mp ha i) (hp i) (hb i)
   refine ⟨fun i => (hs i).1,?_⟩
-  have hh := Finset.prod_le_prod (s:=Finset.univ)
+  have hh := Finset.prod_le_prod₀ (s:=Finset.univ)
     (fun i _ => mul_nonneg (div_pos (exp_pos _) (D.Vp ι)).le (sq_nonneg _))
     (fun i _ => (hs i).2)
   simp only [Finset.prod_mul_distrib,Finset.prod_div_distrib,Finset.prod_const,

@@ -1,4 +1,8 @@
-import Erdos89.LimitPoint
+module
+
+public import Erdos89.LimitPoint
+
+@[expose] public section
 
 /-!
 # Affine chart for the limiting direction law

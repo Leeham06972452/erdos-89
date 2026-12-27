@@ -1,4 +1,8 @@
-import Erdos89.Truncation
+module
+
+public import Erdos89.Truncation
+
+@[expose] public section
 
 /-!
 # Coefficients of a truncated block

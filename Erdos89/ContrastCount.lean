@@ -1,4 +1,8 @@
-import Erdos89.FilterLoss
+module
+
+public import Erdos89.FilterLoss
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

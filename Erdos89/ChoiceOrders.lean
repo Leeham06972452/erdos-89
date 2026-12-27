@@ -1,4 +1,8 @@
-import Erdos89.UniformPlaces
+module
+
+public import Erdos89.UniformPlaces
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

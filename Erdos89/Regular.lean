@@ -1,4 +1,8 @@
-import Erdos89.Supply
+module
+
+public import Erdos89.Supply
+
+@[expose] public section
 
 /-!
 # Simultaneous removal of coincidences between multipliers

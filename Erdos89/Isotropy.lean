@@ -1,4 +1,8 @@
-import Erdos89.Shrink
+module
+
+public import Erdos89.Shrink
+
+@[expose] public section
 
 /-!
 # Radial normalization with an exceptional hyperplane

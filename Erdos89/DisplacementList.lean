@@ -1,4 +1,8 @@
-import Erdos89.QuietOrders
+module
+
+public import Erdos89.QuietOrders
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

@@ -1,4 +1,8 @@
-import Erdos89.ShortBasis
+module
+
+public import Erdos89.ShortBasis
+
+@[expose] public section
 
 /-!
 # Packing elements with small phase

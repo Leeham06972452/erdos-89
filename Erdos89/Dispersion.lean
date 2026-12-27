@@ -1,4 +1,8 @@
-import Erdos89.Placement
+module
+
+public import Erdos89.Placement
+
+@[expose] public section
 
 /-!
 # Dispersion below the parent scale

@@ -1,4 +1,8 @@
-import Erdos89.OuterRatio
+module
+
+public import Erdos89.OuterRatio
+
+@[expose] public section
 
 /-!
 # Adjoining one embedding

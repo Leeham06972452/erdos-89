@@ -1,4 +1,8 @@
-import Erdos89.EqualLength
+module
+
+public import Erdos89.EqualLength
+
+@[expose] public section
 
 /-!
 # The terminal distinct-distance bound

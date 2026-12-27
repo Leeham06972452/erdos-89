@@ -1,4 +1,8 @@
-import Erdos89.BoxClasses
+module
+
+public import Erdos89.BoxClasses
+
+@[expose] public section
 
 noncomputable section
 open Finset Real
@@ -382,7 +386,7 @@ lemma block_product (hj : J ⊆ block I ps v M) (hk : (v^200)^J.card ≤ M) :
     prodP ps J ≤ M := by
   refine le_trans ?_ hk
   rw [← prod_const]
-  exact prod_le_prod (fun _ _ => Nat.cast_nonneg _) fun _ hi => (mem_filter.mp (hj hi)).2.2.1
+  exact prod_le_prod₀ (fun _ _ => Nat.cast_nonneg _) fun _ hi => (mem_filter.mp (hj hi)).2.2.1
 
 lemma block_single (hj : J ⊆ block I ps v M) (hk : J.card = 1) :
     prodP ps J ≤ M := by

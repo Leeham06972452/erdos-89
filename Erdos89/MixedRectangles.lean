@@ -1,4 +1,8 @@
-import Erdos89.LargeOrders
+module
+
+public import Erdos89.LargeOrders
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

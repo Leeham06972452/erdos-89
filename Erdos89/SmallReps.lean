@@ -1,5 +1,9 @@
-import Erdos89.Packing
-import Erdos89.Gram
+module
+
+public import Erdos89.Packing
+public import Erdos89.Gram
+
+@[expose] public section
 
 /-!
 # Short simultaneous representatives

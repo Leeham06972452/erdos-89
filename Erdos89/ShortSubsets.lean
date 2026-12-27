@@ -1,4 +1,8 @@
-import Erdos89.Agreements
+module
+
+public import Erdos89.Agreements
+
+@[expose] public section
 
 noncomputable section
 open Finset Real
@@ -352,7 +356,7 @@ lemma few_tilts (h : Selected P U j M Z o g) (hv : v ∈ j.used)
       rw [hc,← pow_mul,← pow_mul]; ring_nf
     refine hl.trans (he'.le.trans ?_)
     rw [← prod_const]
-    exact prod_le_prod (fun _ _ => by positivity) (fun i h' => (mem_filter.mp (hJ h')).2.1)
+    exact prod_le_prod₀ (fun _ _ => by positivity) (fun i h' => (mem_filter.mp (hJ h')).2.1)
   have hm := hpass.many J hJ hc.le hi (hit o j.rest j.rest g) (filter_subset ..)
     fun i h' => a.fixed h (he (hj h')) (mem_filter.mp (hj h')).2
   rw [min_eq_right hp] at hm

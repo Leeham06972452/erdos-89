@@ -1,4 +1,8 @@
-import Erdos89.SignificantSet
+module
+
+public import Erdos89.SignificantSet
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

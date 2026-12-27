@@ -1,4 +1,8 @@
-import Erdos89.Exponents
+module
+
+public import Erdos89.Exponents
+
+@[expose] public section
 
 /-!
 # Counting surviving vectors of one prescribed length

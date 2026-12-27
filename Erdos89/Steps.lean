@@ -1,4 +1,8 @@
-import Erdos89.GridLevels
+module
+
+public import Erdos89.GridLevels
+
+@[expose] public section
 
 /-!
 # Separated samples from one side of a progression

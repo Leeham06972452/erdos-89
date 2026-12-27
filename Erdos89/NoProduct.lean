@@ -1,4 +1,8 @@
-import Erdos89.ChannelEstimate
+module
+
+public import Erdos89.ChannelEstimate
+
+@[expose] public section
 
 /-!
 # Polynomials on integer translates

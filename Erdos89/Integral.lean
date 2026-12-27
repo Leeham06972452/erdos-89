@@ -1,5 +1,9 @@
-import Erdos89.Hermite
-import Erdos89.Balancing
+module
+
+public import Erdos89.Hermite
+public import Erdos89.Balancing
+
+@[expose] public section
 
 /-!
 # Reduction to dense subsets of one fixed integral lattice

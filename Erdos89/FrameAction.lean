@@ -1,4 +1,8 @@
-import Erdos89.Triangular
+module
+
+public import Erdos89.Triangular
+
+@[expose] public section
 
 /-!
 # Bi-Lipschitz action in the adapted frame

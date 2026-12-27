@@ -1,4 +1,8 @@
-import Erdos89.LocalCountable
+module
+
+public import Erdos89.LocalCountable
+
+@[expose] public section
 
 noncomputable section
 open Finset Filter Polynomial Real
@@ -163,7 +167,7 @@ theorem det_bound (A : Matrix ι ι ℂ) (h : ∀ i j, ‖A i j‖ ≤ B) (hb : 
       have hs : ‖((Equiv.Perm.sign σ:ℤ):ℂ)‖ = 1 := by
         rcases Int.units_eq_one_or (Equiv.Perm.sign σ) with h|h <;> simp [h]
       rw [hs,one_mul]
-      exact prod_le_prod (fun _ _ => norm_nonneg _) fun i _ => h _ _
+      exact prod_le_prod₀ (fun _ _ => norm_nonneg _) fun i _ => h _ _
     _ ≤ _ := by
       simp only [prod_const,card_univ,sum_const,nsmul_eq_mul,Fintype.card_perm,mul_pow]
       exact mul_le_mul_of_nonneg_right (by exact_mod_cast Nat.factorial_le_pow _) (by positivity)

@@ -1,4 +1,8 @@
-import Erdos89.BoxSpectrum
+module
+
+public import Erdos89.BoxSpectrum
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter
@@ -102,7 +106,7 @@ theorem prob_powerset (T : Finset (Place L₀)) :
   rw [volume,exp_sum]
   unfold prob
   rw [← prod_one_add]
-  apply prod_le_prod (fun i _ => add_nonneg zero_le_one (chance_pos _).le)
+  apply prod_le_prod₀ (fun i _ => add_nonneg zero_le_one (chance_pos _).le)
   exact fun i _ => by linarith [add_one_le_exp (chance i)]
 
 theorem attach_prob (I₀ : NZ F.K) (T : Finset (Place F.K)) :

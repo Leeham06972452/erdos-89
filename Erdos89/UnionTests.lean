@@ -1,4 +1,8 @@
-import Erdos89.LargeDiscriminant
+module
+
+public import Erdos89.LargeDiscriminant
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter
@@ -153,7 +157,7 @@ theorem bound (hf : ∀ p ∈ I, f p ∈ Set.Icc 0 1) (k : ℕ) :
       have hh : ∀ p ∈ insert i I, 0 ≤ 1-f p := fun _ h => sub_nonneg.mpr (hf _ h).2
       simp only [avoid,approx,chunks,level,poly,Nat.not_lt_zero,filter_false,sum_empty,
         sub_zero,powersetCard_zero,sum_singleton,prod_empty,abs_of_nonneg (prod_nonneg hh)]
-      exact prod_le_one hh (fun _ h => sub_le_self _ (hf _ h).1)
+      exact prod_le_one₀ hh (fun _ h => sub_le_self _ (hf _ h).1)
     | succ k =>
       have hi' := (hf i (mem_insert_self ..)).1
       have ha := ih (fun _ h => hf _ (mem_insert_of_mem h))
@@ -169,7 +173,7 @@ theorem level_scaled (hf : ∀ p ∈ I, 0 ≤ f p) (ha : 0 ≤ a) (ha' : a ≤ 1
     level k I (fun i => a*f i) ≤ exp (exp 1 * ∑ i ∈ I, f i - k * 1) := by
   refine le_trans ?_ (elementary_tail hf (fun _ h => (mem_powersetCard.mp h).imp_right
     (fun h => h.ge)) zero_le_one)
-  refine sum_le_sum fun S hs => prod_le_prod ?_ ?_
+  refine sum_le_sum fun S hs => prod_le_prod₀ ?_ ?_
   · exact fun i hi => mul_nonneg ha (hf i ((mem_powersetCard.mp hs).1 hi))
   exact fun i hi => mul_le_of_le_one_left (hf i ((mem_powersetCard.mp hs).1 hi)) ha'
 

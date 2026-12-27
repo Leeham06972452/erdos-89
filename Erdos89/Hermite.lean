@@ -1,4 +1,8 @@
-import Erdos89.CompactReduction
+module
+
+public import Erdos89.CompactReduction
+
+@[expose] public section
 
 /-!
 # Removing uniformity in the field

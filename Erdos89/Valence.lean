@@ -1,4 +1,8 @@
-import Erdos89.Cells
+module
+
+public import Erdos89.Cells
+
+@[expose] public section
 
 /-!
 # Marginal bounds for the incidence relation on cells

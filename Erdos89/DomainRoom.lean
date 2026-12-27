@@ -1,4 +1,8 @@
-import Erdos89.BalanceDomain
+module
+
+public import Erdos89.BalanceDomain
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

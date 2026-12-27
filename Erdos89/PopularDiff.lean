@@ -1,4 +1,8 @@
-import Erdos89.ForkRadius
+module
+
+public import Erdos89.ForkRadius
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

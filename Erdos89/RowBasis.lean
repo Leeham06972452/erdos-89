@@ -1,4 +1,8 @@
-import Erdos89.Narrowest
+module
+
+public import Erdos89.Narrowest
+
+@[expose] public section
 
 /-!
 # A triangular basis with controlled coefficients

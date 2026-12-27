@@ -1,4 +1,8 @@
-import Erdos89.Band
+module
+
+public import Erdos89.Band
+
+@[expose] public section
 
 /-!
 # A common set for the individual normalizations

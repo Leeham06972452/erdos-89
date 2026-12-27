@@ -1,5 +1,9 @@
-import Erdos89.DenseBox
-import Erdos89.Transfer
+module
+
+public import Erdos89.DenseBox
+public import Erdos89.Transfer
+
+@[expose] public section
 
 /-!
 # A quasi-polynomial Bogolyubov–Ruzsa estimate

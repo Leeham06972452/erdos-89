@@ -1,4 +1,8 @@
-import Erdos89.LongCount
+module
+
+public import Erdos89.LongCount
+
+@[expose] public section
 
 /-!
 # Passing from few long segments to a small diameter

@@ -1,4 +1,8 @@
-import Erdos89.UnitRoute
+module
+
+public import Erdos89.UnitRoute
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

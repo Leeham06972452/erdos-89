@@ -1,4 +1,8 @@
-import Erdos89.BalanceEstimate
+module
+
+public import Erdos89.BalanceEstimate
+
+@[expose] public section
 
 noncomputable section
 open MeasureTheory Filter Set Real

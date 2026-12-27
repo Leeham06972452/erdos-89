@@ -1,4 +1,8 @@
-import Erdos89.PowerSaving
+module
+
+public import Erdos89.PowerSaving
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

@@ -1,4 +1,8 @@
-import Erdos89.Graph
+module
+
+public import Erdos89.Graph
+
+@[expose] public section
 
 /-!
 # Transfer from a cyclic model

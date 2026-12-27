@@ -1,4 +1,8 @@
-import Erdos89.CutPlaces
+module
+
+public import Erdos89.CutPlaces
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

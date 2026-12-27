@@ -1,4 +1,8 @@
-import Erdos89.LocalDigits
+module
+
+public import Erdos89.LocalDigits
+
+@[expose] public section
 
 noncomputable section
 open Finset Real NumberField IsDedekindDomain

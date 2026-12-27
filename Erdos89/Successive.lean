@@ -1,4 +1,8 @@
-import Erdos89.Progression
+module
+
+public import Erdos89.Progression
+
+@[expose] public section
 
 /-!
 # Successive radii yield a large proper progression

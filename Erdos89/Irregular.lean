@@ -1,4 +1,8 @@
-import Erdos89.Valence
+module
+
+public import Erdos89.Valence
+
+@[expose] public section
 
 /-!
 # Controlling exceptional matches

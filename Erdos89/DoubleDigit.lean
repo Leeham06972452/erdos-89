@@ -1,4 +1,8 @@
-import Erdos89.ZeroPattern
+module
+
+public import Erdos89.ZeroPattern
+
+@[expose] public section
 
 noncomputable section
 open Finset Real
@@ -42,7 +46,7 @@ theorem moduli_pos (J : Finset β) : 0 < d.moduli J :=
   prod_pos (fun i _ => (d.prime i).pos)
 
 theorem moduli_le {I J : Finset β} (h : I ⊆ J) : d.moduli I ≤ d.moduli J :=
-  prod_le_prod_of_subset_of_one_le' h (fun i _ _ => (d.prime i).pos)
+  prod_le_prod_of_subset_of_one_le h (fun i _ _ => (d.prime i).pos)
 
 theorem read_mul (i : β) {x : d.G i} (hx : d.step i x = 0) (n : ℕ) :
     d.digit i (n • x) = n * d.digit i x := by

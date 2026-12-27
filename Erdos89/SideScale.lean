@@ -1,4 +1,8 @@
-import Erdos89.BudgetScale
+module
+
+public import Erdos89.BudgetScale
+
+@[expose] public section
 
 /-!
 # Verifying the rank and side length parameters

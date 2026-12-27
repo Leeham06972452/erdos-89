@@ -1,4 +1,8 @@
-import Erdos89.Reduction
+module
+
+public import Erdos89.Reduction
+
+@[expose] public section
 
 /-!
 # A reduction with a qualitative terminal estimate

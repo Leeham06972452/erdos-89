@@ -1,4 +1,8 @@
-import Erdos89.Sanders
+module
+
+public import Erdos89.Sanders
+
+@[expose] public section
 
 /-!
 # Extracting a long side and a small covering

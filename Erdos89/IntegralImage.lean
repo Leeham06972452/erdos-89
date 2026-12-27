@@ -1,4 +1,8 @@
-import Erdos89.ScaleTuple
+module
+
+public import Erdos89.ScaleTuple
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

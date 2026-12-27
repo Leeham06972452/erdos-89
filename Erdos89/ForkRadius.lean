@@ -1,4 +1,8 @@
-import Erdos89.RegularStamps
+module
+
+public import Erdos89.RegularStamps
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

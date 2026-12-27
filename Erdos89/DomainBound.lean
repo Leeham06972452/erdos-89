@@ -1,4 +1,8 @@
-import Erdos89.DomainRates
+module
+
+public import Erdos89.DomainRates
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

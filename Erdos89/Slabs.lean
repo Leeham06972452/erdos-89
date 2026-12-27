@@ -1,4 +1,8 @@
-import Erdos89.Packing
+module
+
+public import Erdos89.Packing
+
+@[expose] public section
 
 /-!
 # Separating the embeddings

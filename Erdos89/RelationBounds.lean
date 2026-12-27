@@ -1,4 +1,8 @@
-import Erdos89.ValueCount
+module
+
+public import Erdos89.ValueCount
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

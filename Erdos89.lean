@@ -1,6 +1,10 @@
-import Erdos89.BoxImprovement
-import Erdos89.Reduction
-import Erdos89.External.Grid
+module
+
+public import Erdos89.BoxImprovement
+public import Erdos89.Reduction
+public import Erdos89.External.Grid
+
+@[expose] public section
 
 /-!
 # Erdős problem 89 — distinct distances in the Euclidean plane

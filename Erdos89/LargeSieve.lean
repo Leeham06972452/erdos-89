@@ -1,5 +1,9 @@
-import Erdos89.Thickening
-import Erdos89.Bessel
+module
+
+public import Erdos89.Thickening
+public import Erdos89.Bessel
+
+@[expose] public section
 
 /-!
 # A large sieve inequality for residue kernels in a balanced box

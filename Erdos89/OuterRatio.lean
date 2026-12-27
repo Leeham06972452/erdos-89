@@ -1,4 +1,8 @@
-import Erdos89.Observable
+module
+
+public import Erdos89.Observable
+
+@[expose] public section
 
 /-!
 # Outside a narrow strip the quotient of endpoints predicts the slope

@@ -1,5 +1,9 @@
-import Erdos89.SmallReps
-import Erdos89.SieveAverage
+module
+
+public import Erdos89.SmallReps
+public import Erdos89.SieveAverage
+
+@[expose] public section
 
 /-!
 # Ideal counting in a fixed field

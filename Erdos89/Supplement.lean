@@ -1,4 +1,8 @@
-import Erdos89.LargeCase
+module
+
+public import Erdos89.LargeCase
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

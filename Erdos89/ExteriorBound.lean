@@ -1,4 +1,8 @@
-import Erdos89.HeavyRows
+module
+
+public import Erdos89.HeavyRows
+
+@[expose] public section
 
 noncomputable section
 open Finset Real NumberField IsDedekindDomain

@@ -1,4 +1,8 @@
-import Erdos89.CrossCount
+module
+
+public import Erdos89.CrossCount
+
+@[expose] public section
 
 /-!
 # Sieving one side of every exchanged pair of prime ideals

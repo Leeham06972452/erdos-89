@@ -1,4 +1,8 @@
-import Erdos89.LastDouble
+module
+
+public import Erdos89.LastDouble
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

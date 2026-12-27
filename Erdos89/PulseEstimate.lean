@@ -1,4 +1,8 @@
-import Erdos89.GridGap
+module
+
+public import Erdos89.GridGap
+
+@[expose] public section
 
 noncomputable section
 open MeasureTheory Filter Set Metric

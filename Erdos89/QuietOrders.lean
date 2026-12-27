@@ -1,4 +1,8 @@
-import Erdos89.ShortList
+module
+
+public import Erdos89.ShortList
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

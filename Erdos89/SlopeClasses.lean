@@ -1,5 +1,9 @@
-import Erdos89.ManyMarks
-import Erdos89.SlopeBound
+module
+
+public import Erdos89.ManyMarks
+public import Erdos89.SlopeBound
+
+@[expose] public section
 
 /-!
 # Classifying slopes with a label of the first match

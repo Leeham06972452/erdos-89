@@ -1,4 +1,8 @@
-import Erdos89
+module
+
+public import Solution
+
+@[expose] public section
 
 /-!
 # Check the public statements and their transitive axioms
@@ -54,3 +58,11 @@ to print exactly the three standard Lean axioms below.
 -- Show the final results even when the silent guards all succeed.
 #print axioms Erdos89.erdos_89
 #print axioms Erdos89.erdos_89_theta
+
+/-- info: 'Erdos89.planar_distinct_distances' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Erdos89.planar_distinct_distances
+
+/-- info: 'Erdos89.minimal_distinct_distances_theta' depends on axioms: [propext, Classical.choice, Quot.sound] -/
+#guard_msgs in
+#print axioms Erdos89.minimal_distinct_distances_theta

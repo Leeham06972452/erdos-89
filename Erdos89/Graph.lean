@@ -1,4 +1,8 @@
-import Erdos89.Rounding
+module
+
+public import Erdos89.Rounding
+
+@[expose] public section
 
 /-!
 # A two-sided Freiman model on the difference region

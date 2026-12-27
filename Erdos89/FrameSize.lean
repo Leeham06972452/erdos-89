@@ -1,4 +1,8 @@
-import Erdos89.UniformCost
+module
+
+public import Erdos89.UniformCost
+
+@[expose] public section
 
 /-!
 # Number of cells, slope bounds and mesh sizes

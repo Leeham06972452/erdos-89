@@ -1,4 +1,8 @@
-import Erdos89.NoProduct
+module
+
+public import Erdos89.NoProduct
+
+@[expose] public section
 
 /-!
 # Equality of null sets for a distribution and its linear images

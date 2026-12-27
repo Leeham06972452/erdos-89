@@ -1,4 +1,8 @@
-import Erdos89.Crop
+module
+
+public import Erdos89.Crop
+
+@[expose] public section
 
 /-!
 # Diameter propagation up the flag

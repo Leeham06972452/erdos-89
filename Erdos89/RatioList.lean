@@ -1,4 +1,8 @@
-import Erdos89.TerminalCleanup
+module
+
+public import Erdos89.TerminalCleanup
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

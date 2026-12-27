@@ -1,4 +1,8 @@
-import Erdos89.TestRows
+module
+
+public import Erdos89.TestRows
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter
@@ -504,7 +508,7 @@ theorem sides_vol (M : ι → ℕ) : ((sides M).card:ℝ) = ∏ i, (2*(M i:ℝ)+
 theorem sides_bound (h : ∀ i, 2*(M i:ℝ)+1 ≤ X * (2*(M' i:ℝ)+1)) :
     ((sides M).card:ℝ) ≤ X ^ Fintype.card ι * ((sides M').card:ℝ) := by
   rw [sides_vol,sides_vol]
-  exact (prod_le_prod (s := univ) (fun _ _ => by positivity)
+  exact (prod_le_prod₀ (s := univ) (fun _ _ => by positivity)
     (fun i _ => h i)).trans_eq (by rw [prod_mul_distrib,prod_const,card_univ])
 
 theorem trim_loss (M : ι → ℕ) (hm : 0 < m) :

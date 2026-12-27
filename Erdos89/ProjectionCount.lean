@@ -1,4 +1,8 @@
-import Erdos89.CellError
+module
+
+public import Erdos89.CellError
+
+@[expose] public section
 
 /-!
 # Counting the cells hit by a projection

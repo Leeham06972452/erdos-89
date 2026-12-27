@@ -1,4 +1,8 @@
-import Erdos89.Shifts
+module
+
+public import Erdos89.Shifts
+
+@[expose] public section
 
 /-!
 # Fourier identities for a finite abelian group

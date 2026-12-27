@@ -1,4 +1,8 @@
-import Erdos89.CrossEnergy
+module
+
+public import Erdos89.CrossEnergy
+
+@[expose] public section
 
 /-!
 # Cells for a system of source and target labels

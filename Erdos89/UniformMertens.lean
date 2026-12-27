@@ -1,4 +1,8 @@
-import Erdos89.RotationBox
+module
+
+public import Erdos89.RotationBox
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

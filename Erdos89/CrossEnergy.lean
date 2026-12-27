@@ -1,5 +1,9 @@
-import Erdos89.MotionCosts
-import Erdos89.Asymptotics
+module
+
+public import Erdos89.MotionCosts
+public import Erdos89.Asymptotics
+
+@[expose] public section
 
 /-!
 # Two populations in the comparison estimate

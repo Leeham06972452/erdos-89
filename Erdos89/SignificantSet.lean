@@ -1,4 +1,8 @@
-import Erdos89.GraphCoverage
+module
+
+public import Erdos89.GraphCoverage
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

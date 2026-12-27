@@ -1,4 +1,8 @@
-import Erdos89.AlmostPeriods
+module
+
+public import Erdos89.AlmostPeriods
+
+@[expose] public section
 
 /-!
 # A dense set of shifts with a large iterated correlation

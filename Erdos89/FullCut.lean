@@ -1,4 +1,8 @@
-import Erdos89.Crowded
+module
+
+public import Erdos89.Crowded
+
+@[expose] public section
 
 noncomputable section
 open MeasureTheory Set Real Filter

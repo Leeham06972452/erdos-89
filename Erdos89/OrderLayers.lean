@@ -1,4 +1,8 @@
-import Erdos89.LevelLists
+module
+
+public import Erdos89.LevelLists
+
+@[expose] public section
 
 noncomputable section
 open Finset Real
@@ -310,7 +314,7 @@ theorem multiplicity (I : Finset (Place 𝕜)) :
     apply (Nat.pow_le_pow_iff_right hl.one_lt).mp
     apply le_trans _ (Nat.le_of_dvd (pow_pos hl.pos _) he)
     rw [← prod_const]
-    exact prod_le_prod' fun q hq => (mem_filter.mp hq).2 ▸ prime_le_norm q
+    exact prod_le_prod fun q hq => (mem_filter.mp hq).2 ▸ prime_le_norm q
   · simp [not_nonempty_iff_eq_empty.mp h]
 end Erdos89.Levels
 
@@ -339,12 +343,12 @@ theorem prod_upper (ps : ι → Place F.K) (ht : 1 ≤ t) (hp : ∀ i ∈ I, (pr
   apply le_trans _ (pow_le_pow_right₀ ht hc)
   unfold Classes.prodP
   rw [← prod_const]
-  exact prod_le_prod (fun _ _ => by positivity) fun i h => hp _ (ho h)
+  exact prod_le_prod₀ (fun _ _ => by positivity) fun i h => hp _ (ho h)
 
 theorem prod_lower (ps : ι → Place F.K) (ht : 0 ≤ l) (hp : ∀ i ∈ I, l ≤ (prime (ps i) : ℝ))
     {n : ℕ} (ho : O ⊆ I) (hc : O.card = n) : l ^ n ≤ Classes.prodP ps O := by
   rw [← hc, ← prod_const]
-  exact prod_le_prod (fun _ _ => ht) fun i h => hp _ (ho h)
+  exact prod_le_prod₀ (fun _ _ => ht) fun i h => hp _ (ho h)
 
 theorem fixed_mono (h : Small.MostlyFixed X ps I E u d) (hu : u ≤ v) (hd : d ≤ t) :
     Small.MostlyFixed X ps I E v t := by

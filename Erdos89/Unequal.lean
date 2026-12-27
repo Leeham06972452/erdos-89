@@ -1,5 +1,9 @@
-import Erdos89.HeavyMismatch
-import Erdos89.Qualified
+module
+
+public import Erdos89.HeavyMismatch
+public import Erdos89.Qualified
+
+@[expose] public section
 
 /-!
 # Comparing the populations at the two ends of a segment

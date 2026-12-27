@@ -1,4 +1,8 @@
-import Erdos89.SampleEntropy
+module
+
+public import Erdos89.SampleEntropy
+
+@[expose] public section
 
 /-!
 # Entropy at a grid scale

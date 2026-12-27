@@ -1,4 +1,8 @@
-import Erdos89.Net
+module
+
+public import Erdos89.Net
+
+@[expose] public section
 
 /-!
 # Marking the light bins of a scalar coordinate

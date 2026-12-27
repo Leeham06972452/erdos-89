@@ -1,4 +1,8 @@
-import Erdos89.SievePoly
+module
+
+public import Erdos89.SievePoly
+
+@[expose] public section
 
 /-!
 # Orthogonality of centered congruence kernels
@@ -66,7 +70,7 @@ abbrev Tuple (Y : ι → Type*) (S : Finset ι) := (i : S) → Y i
 theorem term_bound (res : ∀ i, R → Y i) (S : Finset ι) (x y : R) :
     |term (kernel res) S (x,y)| ≤ ∏ i ∈ S, (Fintype.card (Y i) : ℝ) := by
   rw [term,Finset.abs_prod]
-  exact prod_le_prod (fun _ _ => abs_nonneg _) fun _ _ => center_abs _ _
+  exact prod_le_prod₀ (fun _ _ => abs_nonneg _) fun _ _ => center_abs _ _
 
 section
 variable [DecidableEq ι] (res : ∀ i, R → Y i)

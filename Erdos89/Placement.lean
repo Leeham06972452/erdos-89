@@ -1,4 +1,8 @@
-import Erdos89.Steps
+module
+
+public import Erdos89.Steps
+
+@[expose] public section
 
 /-!
 # Translating a small cluster along a progression

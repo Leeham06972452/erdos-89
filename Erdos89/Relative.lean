@@ -1,4 +1,8 @@
-import Erdos89.SlopeClasses
+module
+
+public import Erdos89.SlopeClasses
+
+@[expose] public section
 
 /-!
 # Relative disks in the punctured complex plane

@@ -1,4 +1,8 @@
-import Erdos89.TwoCheap
+module
+
+public import Erdos89.TwoCheap
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

@@ -1,4 +1,8 @@
-import Erdos89.LongRows
+module
+
+public import Erdos89.LongRows
+
+@[expose] public section
 
 /-!
 # Few comparisons between long projected differences

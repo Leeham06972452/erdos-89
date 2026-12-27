@@ -1,4 +1,8 @@
-import Erdos89.PlaneBlocked
+module
+
+public import Erdos89.PlaneBlocked
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

@@ -1,4 +1,8 @@
-import Erdos89.WordShifts
+module
+
+public import Erdos89.WordShifts
+
+@[expose] public section
 
 /-!
 # Almost periods for an additive correlation

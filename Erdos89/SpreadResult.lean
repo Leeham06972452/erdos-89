@@ -1,4 +1,8 @@
-import Erdos89.LastScale
+module
+
+public import Erdos89.LastScale
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

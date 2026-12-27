@@ -1,4 +1,8 @@
-import Erdos89.ForcedEnergy
+module
+
+public import Erdos89.ForcedEnergy
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

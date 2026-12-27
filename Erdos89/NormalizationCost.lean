@@ -1,4 +1,8 @@
-import Erdos89.Precision
+module
+
+public import Erdos89.Precision
+
+@[expose] public section
 
 /-!
 # Constants for the affine normalization

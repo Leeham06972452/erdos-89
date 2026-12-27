@@ -1,4 +1,8 @@
-import Erdos89.ExceptionalDivisors
+module
+
+public import Erdos89.ExceptionalDivisors
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

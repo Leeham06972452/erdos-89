@@ -1,4 +1,8 @@
-import Erdos89.GridLevels
+module
+
+public import Erdos89.GridLevels
+
+@[expose] public section
 
 /-!
 # Population bounds via projected differences

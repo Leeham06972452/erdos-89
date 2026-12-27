@@ -1,4 +1,8 @@
-import Erdos89.ChoiceOrders
+module
+
+public import Erdos89.ChoiceOrders
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

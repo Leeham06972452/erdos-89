@@ -1,4 +1,8 @@
-import Erdos89.SmallControl
+module
+
+public import Erdos89.SmallControl
+
+@[expose] public section
 
 noncomputable section
 open Finset Real
@@ -425,7 +429,7 @@ lemma tuple_bound {α β : Type*} [DecidableEq β] {A : Finset α} {f : α → �
     exact Fintype.mem_piFinset.mpr fun _ => mem_image_of_mem _ hx'
   apply (Nat.cast_le.mpr (card_le_card he)).trans
   rw [Fintype.card_piFinset,Nat.cast_prod]
-  apply (prod_le_prod (s:=univ) (f:=fun i : I => ((W i).card:ℝ)) (g:=fun _ => B) (fun _ _ => Nat.cast_nonneg _) (fun i _ => h i i.property)).trans
+  apply (prod_le_prod₀ (s:=univ) (f:=fun i : I => ((W i).card:ℝ)) (g:=fun _ => B) (fun _ _ => Nat.cast_nonneg _) (fun i _ => h i i.property)).trans
   rw [prod_const,card_univ,Fintype.card_coe]
 
 def patternLimit (u d B : ℝ) := ((⌊d⌋₊+1:ℕ):ℝ)*u^⌊d⌋₊*B^⌊d⌋₊

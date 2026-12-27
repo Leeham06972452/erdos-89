@@ -1,4 +1,8 @@
-import Erdos89.PointBound
+module
+
+public import Erdos89.PointBound
+
+@[expose] public section
 
 noncomputable section
 open MeasureTheory Filter Set Metric

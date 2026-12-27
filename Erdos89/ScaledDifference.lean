@@ -1,4 +1,8 @@
-import Erdos89.SpinningRepresentative
+module
+
+public import Erdos89.SpinningRepresentative
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter
@@ -407,7 +411,7 @@ theorem det_bound {v : Id L₀ → 𝓞 L₀} (h : ∀ i σ, ‖emb σ (v i)‖ 
       have hs : ‖((Equiv.Perm.sign σ:ℤ):ℂ)‖ = 1 := by
         rcases Int.units_eq_one_or (Equiv.Perm.sign σ) with h|h <;> simp [h]
       rw [norm_mul,hs,one_mul,norm_prod]
-      exact prod_le_prod (fun _ _ => norm_nonneg _) fun i _ => h _ _
+      exact prod_le_prod₀ (fun _ _ => norm_nonneg _) fun i _ => h _ _
     _ ≤ _ := by
       rw [sum_const,nsmul_eq_mul,card_univ,Fintype.card_perm,Embeddings.card]
       gcongr
@@ -495,7 +499,7 @@ theorem scaled_diff (hi : I ≠ 0) (hs : Contained I S₀ f) (hx : ∑ σ, f σ 
       (add_le_add ((hs _ h₁).2 σ) ((hs _ h₂).2 σ))
     rw [← map_sub,he,nsmul_eq_mul,map_mul,map_natCast,norm_mul,Complex.norm_natCast] at ht
     linarith only [ht,mul_le_mul_of_nonneg_right hm (norm_nonneg (emb σ z)),exp_pos (f σ)]
-  have ht := prod_lt_prod_of_nonempty (s := univ)
+  have ht := prod_lt_prod_of_nonempty₀ (s := univ)
     (fun σ _ => mul_pos (exp_pos (X/deg L₀)) (ell_pos σ hz')) (fun σ _ => hu σ) univ_nonempty
   rw [prod_mul_distrib, prod_const,card_univ,Embeddings.card,← exp_nat_mul,← exp_sum,
     show (Module.finrank ℚ L₀:ℝ) = deg L₀ from rfl,mul_div_cancel₀ _ (deg_pos L₀).ne'] at ht

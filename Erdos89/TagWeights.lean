@@ -1,4 +1,8 @@
-import Erdos89.TagCount
+module
+
+public import Erdos89.TagCount
+
+@[expose] public section
 
 /-!
 # From dispersion to a bound on the size of a slope part

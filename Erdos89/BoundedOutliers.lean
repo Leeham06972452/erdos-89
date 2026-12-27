@@ -1,4 +1,8 @@
-import Erdos89.RoadArea
+module
+
+public import Erdos89.RoadArea
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

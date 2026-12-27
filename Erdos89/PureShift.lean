@@ -1,4 +1,8 @@
-import Erdos89.FieldDepth
+module
+
+public import Erdos89.FieldDepth
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

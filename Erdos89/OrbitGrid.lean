@@ -1,4 +1,8 @@
-import Erdos89.CellExclude
+module
+
+public import Erdos89.CellExclude
+
+@[expose] public section
 
 noncomputable section
 open MeasureTheory Filter Set Metric

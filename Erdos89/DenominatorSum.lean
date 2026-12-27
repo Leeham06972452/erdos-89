@@ -1,4 +1,8 @@
-import Erdos89.DomainBound
+module
+
+public import Erdos89.DomainBound
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

@@ -1,4 +1,8 @@
-import Erdos89.BurstCount
+module
+
+public import Erdos89.BurstCount
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

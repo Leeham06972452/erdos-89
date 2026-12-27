@@ -1,4 +1,8 @@
-import Erdos89.GridExtraction
+module
+
+public import Erdos89.GridExtraction
+
+@[expose] public section
 
 /-!
 # Comparing two cell sizes

@@ -1,4 +1,8 @@
-import Erdos89.Simultaneous
+module
+
+public import Erdos89.Simultaneous
+
+@[expose] public section
 
 /-!
 # The two conjugations on complex embeddings

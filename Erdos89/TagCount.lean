@@ -1,4 +1,8 @@
-import Erdos89.SlopeMarks
+module
+
+public import Erdos89.SlopeMarks
+
+@[expose] public section
 
 /-!
 # Counting the occupied marks, with target populations as weights

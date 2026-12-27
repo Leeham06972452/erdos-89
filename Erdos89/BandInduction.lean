@@ -1,4 +1,8 @@
-import Erdos89.ChosenSide
+module
+
+public import Erdos89.ChosenSide
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

@@ -1,4 +1,8 @@
-import Erdos89.MotionBill
+module
+
+public import Erdos89.MotionBill
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

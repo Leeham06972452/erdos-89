@@ -1,4 +1,8 @@
-import Erdos89.TagWeights
+module
+
+public import Erdos89.TagWeights
+
+@[expose] public section
 
 /-!
 # A prescribed-slope estimate on one large subset

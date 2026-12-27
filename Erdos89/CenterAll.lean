@@ -1,4 +1,8 @@
-import Erdos89.GuardCount
+module
+
+public import Erdos89.GuardCount
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

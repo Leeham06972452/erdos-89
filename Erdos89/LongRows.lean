@@ -1,4 +1,8 @@
-import Erdos89.WordCost
+module
+
+public import Erdos89.WordCost
+
+@[expose] public section
 
 /-!
 # Long differences determine the next multiplier up to a small relative error

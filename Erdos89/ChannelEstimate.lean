@@ -1,4 +1,8 @@
-import Erdos89.MatchEntropy
+module
+
+public import Erdos89.MatchEntropy
+
+@[expose] public section
 
 /-!
 # Adding random variables with prescribed conditional distributions

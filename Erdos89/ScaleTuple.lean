@@ -1,4 +1,8 @@
-import Erdos89.Eliminate
+module
+
+public import Erdos89.Eliminate
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter
@@ -495,7 +499,7 @@ theorem tuple_clear (hv : ∀ j, Root (split β j) H) :
   refine ⟨m,prod_pos fun i _ => hd i,?_,fun i => ?_⟩
   · calc
       _ = ∏ i, (d i:ℝ) := by simp [m]
-      _ ≤ ∏ _ : ι × Bool, H := prod_le_prod (fun _ _ => by positivity) fun i _ => h₁ i
+      _ ≤ ∏ _ : ι × Bool, H := prod_le_prod₀ (fun _ _ => by positivity) fun i _ => h₁ i
       _ = _ := by simp
   · have hs (j) : IsIntegral ℤ ((m:ℂ) * (split β j:ℂ)) :=
       integral_mul_of_dvd (dvd_prod_of_mem d (mem_univ _)) (h₂ j)

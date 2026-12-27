@@ -1,4 +1,8 @@
-import Erdos89.GridThick
+module
+
+public import Erdos89.GridThick
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

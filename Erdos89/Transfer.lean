@@ -1,5 +1,9 @@
-import Erdos89.Model
-import Erdos89.Progression
+module
+
+public import Erdos89.Model
+public import Erdos89.Progression
+
+@[expose] public section
 
 /-!
 # Transporting a proper coset progression

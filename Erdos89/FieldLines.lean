@@ -1,5 +1,9 @@
-import Erdos89.FieldProjection
-import Erdos89.MotionCosts
+module
+
+public import Erdos89.FieldProjection
+public import Erdos89.MotionCosts
+
+@[expose] public section
 
 /-!
 # Points on a line over a stable subfield

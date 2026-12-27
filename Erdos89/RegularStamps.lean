@@ -1,4 +1,8 @@
-import Erdos89.SwapBudget
+module
+
+public import Erdos89.SwapBudget
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

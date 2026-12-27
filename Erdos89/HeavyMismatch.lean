@@ -1,4 +1,8 @@
-import Erdos89.Rejected
+module
+
+public import Erdos89.Rejected
+
+@[expose] public section
 
 /-!
 # Comparisons of large and small cells

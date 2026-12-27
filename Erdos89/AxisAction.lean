@@ -1,4 +1,8 @@
-import Erdos89.LayerChart
+module
+
+public import Erdos89.LayerChart
+
+@[expose] public section
 
 /-!
 # Conjugation on differences of rows

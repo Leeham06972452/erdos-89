@@ -1,5 +1,9 @@
-import Erdos89.GridCover
-import Erdos89.Unequal
+module
+
+public import Erdos89.GridCover
+public import Erdos89.Unequal
+
+@[expose] public section
 
 /-!
 # One error budget for the two grid operations

@@ -1,4 +1,8 @@
-import Erdos89.IndexedChart
+module
+
+public import Erdos89.IndexedChart
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter
@@ -742,7 +746,7 @@ theorem norm_price (hs : ∀ p ∈ T₀, log (primeSize p) ≤ Z) :
 theorem by_rational (T₀ : Finset (Place F.K)) :
     exp (-price T₀) ≤ (baseprod T₀:ℝ)⁻¹ := by
   rw [baseprod_inv,exp_neg,price,Real.exp_sum,← prod_inv_distrib]
-  exact prod_le_prod (fun _ _ => by positivity) fun p _ => by
+  exact prod_le_prod₀ (fun _ _ => by positivity) fun p _ => by
     rw [exp_log (primeSize_pos _)]
     exact (inv_le_inv₀ (primeSize_pos _) (rat_pos _)).mpr (rat_size _)
 

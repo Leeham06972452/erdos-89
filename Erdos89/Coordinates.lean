@@ -1,4 +1,8 @@
-import Erdos89.Regular
+module
+
+public import Erdos89.Regular
+
+@[expose] public section
 
 /-!
 # Lifting a finite planar configuration to a field

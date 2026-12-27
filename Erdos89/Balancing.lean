@@ -1,4 +1,8 @@
-import Erdos89.Boxes
+module
+
+public import Erdos89.Boxes
+
+@[expose] public section
 
 /-!
 # Balancing and clearing a box

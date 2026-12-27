@@ -1,4 +1,8 @@
-import Erdos89.GroupingBox
+module
+
+public import Erdos89.GroupingBox
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

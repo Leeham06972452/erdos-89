@@ -1,4 +1,8 @@
-import Erdos89.ChartDensity
+module
+
+public import Erdos89.ChartDensity
+
+@[expose] public section
 
 /-!
 # A real form of a family of complex rows

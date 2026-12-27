@@ -1,4 +1,8 @@
-import Erdos89.Broad
+module
+
+public import Erdos89.Broad
+
+@[expose] public section
 
 /-!
 # A difference bound for the retained source labels

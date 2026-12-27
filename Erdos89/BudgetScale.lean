@@ -1,4 +1,8 @@
-import Erdos89.LargeScale
+module
+
+public import Erdos89.LargeScale
+
+@[expose] public section
 
 /-!
 # Costs at the first scale

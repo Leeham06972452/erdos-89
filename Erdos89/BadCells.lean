@@ -1,4 +1,8 @@
-import Erdos89.Irregular
+module
+
+public import Erdos89.Irregular
+
+@[expose] public section
 
 /-!
 # Counting the matches in irregular cells

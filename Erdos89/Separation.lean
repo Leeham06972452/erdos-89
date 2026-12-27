@@ -1,4 +1,8 @@
-import Erdos89.Slabs
+module
+
+public import Erdos89.Slabs
+
+@[expose] public section
 
 /-!
 # Two large sets with separated coordinates at every embedding

@@ -1,4 +1,8 @@
-import Erdos89.GeneratedField
+module
+
+public import Erdos89.GeneratedField
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

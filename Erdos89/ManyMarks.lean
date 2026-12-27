@@ -1,5 +1,9 @@
-import Erdos89.MotionCosts
-import Erdos89.Partition
+module
+
+public import Erdos89.MotionCosts
+public import Erdos89.Partition
+
+@[expose] public section
 
 /-!
 # A bounded list of marks at each motion

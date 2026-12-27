@@ -1,5 +1,9 @@
-import Erdos89.LabelWeights
-import Erdos89.Rejected
+module
+
+public import Erdos89.LabelWeights
+public import Erdos89.Rejected
+
+@[expose] public section
 
 /-!
 # A bound on the sums possible at one motion

@@ -1,4 +1,8 @@
-import Erdos89.HeavyTarget
+module
+
+public import Erdos89.HeavyTarget
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

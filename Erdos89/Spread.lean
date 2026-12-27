@@ -1,4 +1,8 @@
-import Erdos89.Dispersion
+module
+
+public import Erdos89.Dispersion
+
+@[expose] public section
 
 /-!
 # A scale with a uniform dispersion estimate

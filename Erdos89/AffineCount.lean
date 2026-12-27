@@ -1,4 +1,8 @@
-import Erdos89.ContrastCount
+module
+
+public import Erdos89.ContrastCount
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

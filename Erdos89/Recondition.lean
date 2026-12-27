@@ -1,4 +1,8 @@
-import Erdos89.Detection
+module
+
+public import Erdos89.Detection
+
+@[expose] public section
 
 /-!
 # Restoring the projection estimates after adjoining a coordinate

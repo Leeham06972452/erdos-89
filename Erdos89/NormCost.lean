@@ -1,4 +1,8 @@
-import Erdos89.PrimeFew
+module
+
+public import Erdos89.PrimeFew
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

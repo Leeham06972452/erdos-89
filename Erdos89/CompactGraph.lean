@@ -1,4 +1,8 @@
-import Erdos89.NearGraph
+module
+
+public import Erdos89.NearGraph
+
+@[expose] public section
 
 noncomputable section
 open MeasureTheory Filter Set Metric

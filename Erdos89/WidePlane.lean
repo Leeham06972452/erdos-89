@@ -1,6 +1,10 @@
-import Erdos89.TwoAngles
+module
 
-import Erdos89.ChartDensity
+public import Erdos89.TwoAngles
+
+public import Erdos89.ChartDensity
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

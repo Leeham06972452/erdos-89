@@ -1,5 +1,9 @@
-import Erdos89.OppositeCount
-import Erdos89.Dyadic
+module
+
+public import Erdos89.OppositeCount
+public import Erdos89.Dyadic
+
+@[expose] public section
 
 noncomputable section
 open Finset

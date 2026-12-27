@@ -1,4 +1,8 @@
-import Erdos89.RowLimit
+module
+
+public import Erdos89.RowLimit
+
+@[expose] public section
 
 /-!
 # Normalization by affine statistics of a single label

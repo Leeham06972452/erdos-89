@@ -1,4 +1,8 @@
-import Erdos89.SupplementRate
+module
+
+public import Erdos89.SupplementRate
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter NumberField

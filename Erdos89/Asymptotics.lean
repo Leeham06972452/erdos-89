@@ -1,4 +1,8 @@
-import Erdos89.Boxes
+module
+
+public import Erdos89.Boxes
+
+@[expose] public section
 
 /-!
 # Passing between the uniform bound, big O, and counterexample sequences

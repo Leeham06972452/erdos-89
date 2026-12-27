@@ -1,4 +1,8 @@
-import Erdos89.Tilt
+module
+
+public import Erdos89.Tilt
+
+@[expose] public section
 
 /-!
 # A low rank set of frequencies controlling the large spectrum

@@ -1,5 +1,9 @@
-import Erdos89.CoordinateField
-import Erdos89.EmbeddingCount
+module
+
+public import Erdos89.CoordinateField
+public import Erdos89.EmbeddingCount
+
+@[expose] public section
 
 /-!
 # Separating complex embeddings

@@ -1,4 +1,8 @@
-import Erdos89.ThinMatches
+module
+
+public import Erdos89.ThinMatches
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

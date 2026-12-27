@@ -1,4 +1,8 @@
-import Erdos89.PassingDensity
+module
+
+public import Erdos89.PassingDensity
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

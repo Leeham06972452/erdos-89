@@ -1,4 +1,8 @@
-import Erdos89.LowerProjection
+module
+
+public import Erdos89.LowerProjection
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

@@ -1,4 +1,8 @@
-import Erdos89.Qualified
+module
+
+public import Erdos89.Qualified
+
+@[expose] public section
 
 /-!
 # Extracting entire source cells

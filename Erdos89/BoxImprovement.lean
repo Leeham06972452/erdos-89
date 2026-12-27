@@ -1,5 +1,9 @@
-import Erdos89.NormalizeBox
-import Erdos89.JointSieve
+module
+
+public import Erdos89.NormalizeBox
+public import Erdos89.JointSieve
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter NumberField

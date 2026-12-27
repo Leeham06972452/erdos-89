@@ -1,4 +1,8 @@
-import Erdos89.MixedMotions
+module
+
+public import Erdos89.MixedMotions
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

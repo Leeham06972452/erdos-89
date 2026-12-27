@@ -1,4 +1,8 @@
-import Erdos89.Adjoin
+module
+
+public import Erdos89.Adjoin
+
+@[expose] public section
 
 /-!
 # Simultaneous induction on the set of embeddings

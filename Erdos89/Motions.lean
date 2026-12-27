@@ -1,4 +1,8 @@
-import Erdos89.Comparisons
+module
+
+public import Erdos89.Comparisons
+
+@[expose] public section
 
 /-!
 # Comparisons as direct motions

@@ -1,5 +1,9 @@
-import Erdos89.SlopeBins
-import Erdos89.IndexCover
+module
+
+public import Erdos89.SlopeBins
+public import Erdos89.IndexCover
+
+@[expose] public section
 
 /-!
 # The grid cover for a single coordinate

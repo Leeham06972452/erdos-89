@@ -1,4 +1,8 @@
-import Erdos89.Sampling
+module
+
+public import Erdos89.Sampling
+
+@[expose] public section
 
 /-!
 # Simultaneous approximation on all translates of a small set

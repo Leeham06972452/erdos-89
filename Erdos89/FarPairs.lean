@@ -1,5 +1,9 @@
-import Erdos89.Anchor
-import Erdos89.Compatible
+module
+
+public import Erdos89.Anchor
+public import Erdos89.Compatible
+
+@[expose] public section
 
 /-!
 # Comparing segments away from the diagonal

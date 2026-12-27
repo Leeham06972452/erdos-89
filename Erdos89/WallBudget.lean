@@ -1,4 +1,8 @@
-import Erdos89.JetTransfer
+module
+
+public import Erdos89.JetTransfer
+
+@[expose] public section
 
 noncomputable section
 open Finset Polynomial

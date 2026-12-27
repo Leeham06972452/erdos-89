@@ -1,4 +1,8 @@
-import Erdos89.NormalizePlaces
+module
+
+public import Erdos89.NormalizePlaces
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

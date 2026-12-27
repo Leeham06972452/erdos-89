@@ -1,5 +1,9 @@
-import Erdos89.WordShifts
-import Erdos89.Avoid
+module
+
+public import Erdos89.WordShifts
+public import Erdos89.Avoid
+
+@[expose] public section
 
 /-!
 # Rounding a real linear functional

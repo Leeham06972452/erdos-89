@@ -1,4 +1,8 @@
-import Erdos89.UniformSamples
+module
+
+public import Erdos89.UniformSamples
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

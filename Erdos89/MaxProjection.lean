@@ -1,4 +1,8 @@
-import Erdos89.AffineCount
+module
+
+public import Erdos89.AffineCount
+
+@[expose] public section
 
 noncomputable section
 open Finset Real
@@ -405,12 +409,12 @@ lemma moduli_ge {U : ℝ} (h : 1 ≤ U) (hp : ∀ i, U ≤ (ringChar (F i):ℝ))
   obtain ⟨i,hi⟩ := hJ
   rw [← moduli_erase F hi]
   exact (hp i).trans (le_mul_of_one_le_right (Nat.cast_nonneg _)
-    (one_le_prod (fun j _ => h.trans (hp j))))
+    (one_le_prod₀ (fun j _ => h.trans (hp j))))
 
 lemma moduli_le {U : ℝ} (h : 1 ≤ U) (hp : ∀ i, (ringChar (F i):ℝ) ≤ U^2)
     (hJ : 2*J.card ≤ b) : moduli F J ≤ U^b := by
   calc
-    _ ≤ ∏ _i ∈ J, U^2 := prod_le_prod (fun _ _ => Nat.cast_nonneg _) (fun i _ => hp i)
+    _ ≤ ∏ _i ∈ J, U^2 := prod_le_prod₀ (fun _ _ => Nat.cast_nonneg _) (fun i _ => hp i)
     _ = U^(2*J.card) := by rw [prod_const,pow_mul]
     _ ≤ _ := pow_le_pow_right₀ h hJ
 end Erdos89.Classes

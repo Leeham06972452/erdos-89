@@ -1,4 +1,8 @@
-import Erdos89.Conjugation
+module
+
+public import Erdos89.Conjugation
+
+@[expose] public section
 
 /-!
 # Finitely many exponent patterns for a given length

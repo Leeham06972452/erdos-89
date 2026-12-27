@@ -1,4 +1,8 @@
-import Erdos89.SplitWeights
+module
+
+public import Erdos89.SplitWeights
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

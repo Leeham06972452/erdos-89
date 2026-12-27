@@ -1,4 +1,8 @@
-import Erdos89.RichLines
+module
+
+public import Erdos89.RichLines
+
+@[expose] public section
 
 /-!
 # Generic projection of affine lines over a subfield

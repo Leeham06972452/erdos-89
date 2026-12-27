@@ -1,4 +1,8 @@
-import Erdos89.CharacterPhase
+module
+
+public import Erdos89.CharacterPhase
+
+@[expose] public section
 
 /-!
 # Dense Bogolyubov–Ruzsa theorem, with explicit parameters

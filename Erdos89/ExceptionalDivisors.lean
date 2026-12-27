@@ -1,5 +1,9 @@
-import Erdos89.ScaledDifference
-import Erdos89.Exponents
+module
+
+public import Erdos89.ScaledDifference
+public import Erdos89.Exponents
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter
@@ -79,7 +83,7 @@ theorem euler (h : ∀ I ∈ A₀, Supported P₀ I) (f : Place L₀ → ℕ →
   refine (sum_le_sum_of_subset_of_nonneg hs (fun _ _ _ => prod_nonneg fun _ _ => hf _ _)).trans ?_
   have hprod := prod_univ_sum (fun _ : P₀ => range (K+1)) (fun p i => f p.val i)
   rw [← hprod]
-  exact prod_le_prod (fun _ _ => sum_nonneg fun _ _ => hf _ _) (fun p _ => hg _ p.property _)
+  exact prod_le_prod₀ (fun _ _ => sum_nonneg fun _ _ => hf _ _) (fun p _ => hg _ p.property _)
 
 
 end Counting

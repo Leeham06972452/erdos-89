@@ -1,4 +1,8 @@
-import Erdos89.Harmonic
+module
+
+public import Erdos89.Harmonic
+
+@[expose] public section
 
 /-!
 # The reciprocal Euler product up to a finite cutoff
@@ -124,7 +128,7 @@ theorem euler (K : Type) [Field K] [NumberField K] :
     exact ha.trans (hb' Y hy.le).2
   calc
     _ ≤ ∏ p ∈ B, (1 + 1 / primeSize p) * Real.exp (2 * (1 / primeSize p ^ 2)) := by
-      apply prod_le_prod _ (fun p _ => correction (two_le_primeSize p))
+      apply prod_le_prod₀ _ (fun p _ => correction (two_le_primeSize p))
       intro p _
       have hp := sub_pos.mpr (one_lt_primeSize p)
       positivity
@@ -152,7 +156,7 @@ theorem half_euler (K : Type) [Field K] [NumberField K] :
   apply le_trans _ ((Real.sqrt_le_sqrt h).trans_eq (Real.sqrt_mul hD.le _))
   rw [Real.sqrt_sq_eq_abs]
   apply le_trans _ (le_abs_self _)
-  exact prod_le_prod (fun p _ => add_nonneg zero_le_one (weight_pos hp p).le)
+  exact prod_le_prod₀ (fun p _ => add_nonneg zero_le_one (weight_pos hp p).le)
     fun p _ => add_le_add le_rfl (one_div_le_one_div_of_le (sub_pos.mpr (one_lt_primeSize p))
       (sub_le_sub (primeSize_le_normQ p (hp p)) le_rfl))
 

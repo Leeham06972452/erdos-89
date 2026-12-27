@@ -1,4 +1,8 @@
-import Erdos89.BandInduction
+module
+
+public import Erdos89.BandInduction
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

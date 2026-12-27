@@ -1,4 +1,8 @@
-import Erdos89.BoxRegion
+module
+
+public import Erdos89.BoxRegion
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

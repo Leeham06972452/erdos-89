@@ -1,4 +1,8 @@
-import Erdos89.External.GuthKatz
+module
+
+public import Erdos89.External.GuthKatz
+
+@[expose] public section
 
 noncomputable section
 open Finset Polynomial
@@ -244,7 +248,7 @@ theorem some_partial {f : Poly} (h : f.totalDegree ≠ 0) :
   have he : Finsupp.single i 1 ≤ s := Finsupp.single_le_iff.mpr
     (Nat.one_le_iff_ne_zero.mpr hi)
   have eq := coeff_pderiv (i := i) f (s - Finsupp.single i 1)
-  rw [tsub_add_cancel_of_le he,hn,coeff_zero] at eq
+  rw [tsub_add_cancel_of_le he,hn,AddMonoidAlgebra.coeff_zero] at eq
   exact (mul_eq_zero.mp eq.symm).resolve_right (by positivity)
 
 end Erdos89.Wall

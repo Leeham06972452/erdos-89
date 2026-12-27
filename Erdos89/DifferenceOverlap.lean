@@ -1,4 +1,8 @@
-import Erdos89.WideField
+module
+
+public import Erdos89.WideField
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

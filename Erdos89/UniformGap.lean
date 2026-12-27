@@ -1,4 +1,8 @@
-import Erdos89.FitPosterior
+module
+
+public import Erdos89.FitPosterior
+
+@[expose] public section
 
 noncomputable section
 open MeasureTheory Filter Set Metric

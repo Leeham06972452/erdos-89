@@ -1,4 +1,8 @@
-import Erdos89.OrderRegisters
+module
+
+public import Erdos89.OrderRegisters
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

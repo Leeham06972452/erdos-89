@@ -1,4 +1,8 @@
-import Erdos89.NormCost
+module
+
+public import Erdos89.NormCost
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

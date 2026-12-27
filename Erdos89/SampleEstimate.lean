@@ -1,4 +1,8 @@
-import Erdos89.UnionTests
+module
+
+public import Erdos89.UnionTests
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

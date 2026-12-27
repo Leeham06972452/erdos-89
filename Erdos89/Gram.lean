@@ -1,4 +1,8 @@
-import Erdos89.ResidueKernels
+module
+
+public import Erdos89.ResidueKernels
+
+@[expose] public section
 
 /-!
 # From complete averages to estimates on finite sets

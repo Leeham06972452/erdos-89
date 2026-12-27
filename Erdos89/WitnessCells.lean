@@ -1,4 +1,8 @@
-import Erdos89.FrameAction
+module
+
+public import Erdos89.FrameAction
+
+@[expose] public section
 
 /-!
 # A popular set of matches meets a substantial fraction of the cells

@@ -1,4 +1,8 @@
-import Erdos89.Normalization
+module
+
+public import Erdos89.Normalization
+
+@[expose] public section
 
 /-!
 # Keeping a common supply of equal-length comparisons

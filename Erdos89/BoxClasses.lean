@@ -1,4 +1,8 @@
-import Erdos89.Advance
+module
+
+public import Erdos89.Advance
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

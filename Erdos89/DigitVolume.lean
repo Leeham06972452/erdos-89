@@ -1,4 +1,8 @@
-import Erdos89.ContractingDifference
+module
+
+public import Erdos89.ContractingDifference
+
+@[expose] public section
 
 /-!
 # Rounding along a contraction

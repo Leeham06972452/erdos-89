@@ -1,6 +1,6 @@
 # Erdős problem 89 · Distinct distances in the plane
 
-[Read the paper](paper/89-proof.pdf) · [TeX source](paper/89-proof.tex) · [Main Lean theorem](Erdos89.lean#L39-L53) · [Axiom checks](Audit.lean) · [Single-file proof](standalone/Proof.lean)
+[Read the paper](paper/89-proof.pdf) · [TeX source](paper/89-proof.tex) · [Main Lean theorem](Erdos89.lean#L43-L57) · [Axiom checks](Audit.lean) · [Challenge](Challenge.lean) · [Solution](Solution.lean) · [Metadata](formalization.yaml)
 
 How few different distances can $n$ points in the Euclidean plane determine?
 [Erdős problem 89](https://www.erdosproblems.com/89) asks whether the square grid gives the correct order of magnitude.
@@ -22,7 +22,7 @@ D(n) = \Theta\left(\frac{n}{\sqrt{\log n}}\right).
 
 ## What Lean checks
 
-[Section 1 of the paper](paper/89-proof.tex#L85-L110) states the result. The public Lean theorem [`Erdos89.erdos_89`](Erdos89.lean#L39-L53) spells out the set of distances using Mathlib's Euclidean metric.
+[Section 1 of the paper](paper/89-proof.tex#L85-L110) states the result. The public Lean theorem [`Erdos89.erdos_89`](Erdos89.lean#L43-L57) spells out the set of distances using Mathlib's Euclidean metric.
 
 ```lean
 ∃ c : ℝ, 0 < c ∧ ∀ n : ℕ, 2 ≤ n →
@@ -31,38 +31,39 @@ D(n) = \Theta\left(\frac{n}{\sqrt{\log n}}\right).
       (({r : ℝ | ∃ x ∈ P, ∃ y ∈ P, x ≠ y ∧ dist x y = r}).ncard : ℝ)
 ```
 
-Because `n ≥ 2`, the equality `P.ncard = n` implies that `P` is finite. The proof needs no geometric assumptions on the configuration. The [finite-set version](Erdos89.lean#L32-L36) and the [asymptotic bounds](Erdos89.lean#L56-L63) are in the same file.
+Because `n ≥ 2`, the equality `P.ncard = n` implies that `P` is finite. The proof needs no geometric assumptions on the configuration. The [finite-set version](Erdos89.lean#L36-L40) and the [asymptotic bounds](Erdos89.lean#L60-L67) are in the same file.
 
-Both the modular and single-file proofs have been checked with **Lean 4.33.1** and **Mathlib v4.33.1**. [Audit.lean](Audit.lean) guards the transitive axiom lists for ten declarations, including the four main ingredients and both final results. Each uses only `propext`, `Classical.choice` and `Quot.sound`. There is no `sorry` dependency.
+## Palomar comparison
 
-The formalisation establishes the main theorem. Some intermediate estimates and arguments differ from the exposition in the paper.
+[Challenge.lean](Challenge.lean) imports only Mathlib. It gives the two statements in full, with a deliberate `by sorry` placeholder for each. [Solution.lean](Solution.lean) proves them in a separate module that imports the proof library. No proof imports the challenge. [comparator.json](comparator.json) selects both declarations.
+
+| Compared declaration in `Erdos89` | Meaning | Proof |
+| --- | --- | --- |
+| `planar_distinct_distances` | Theorem 1.1, with the constant chosen before the set and its size | [`erdos_89`](Erdos89.lean#L43-L57) |
+| `minimal_distinct_distances_theta` | Matching upper and lower bounds on the minimum as $n$ tends to infinity | [`erdos_89_theta`](Erdos89.lean#L64-L67) |
+
+The second statement takes an infimum in the natural numbers. For every $n$, one can choose $n$ distinct points on a line, so the set of attainable counts is nonempty and has a least element. Ordered pairs with unequal entries give the same lengths as unordered pairs. The asymptotic statement places no conditions on the values at zero or one.
+
+[Audit.lean](Audit.lean) guards the transitive axiom lists of twelve declarations, including both compared results. The only permitted axioms are `propext`, `Classical.choice` and `Quot.sound`. The proof library and solution contain no `sorry` or additional axioms.
 
 ## Reproduce the checks
 
-With Git and [Elan](https://github.com/leanprover/elan) installed, clone the repository and fetch the Mathlib cache. The [toolchain](lean-toolchain) and [dependency manifest](lake-manifest.json) pin the versions used here.
+The [toolchain](lean-toolchain) and [manifest](lake-manifest.json) pin Lean and Mathlib to **4.35.0**. With Git and [Elan](https://github.com/leanprover/elan) installed, run the following commands.
 
 ```sh
 git clone https://github.com/Leeham06972452/erdos-89.git
 cd erdos-89
 lake exe cache get
+lake build Erdos89 Solution Audit Challenge
 ```
 
-### Single-file check
+The two placeholder warnings in `Challenge.lean` are expected. Use `import Erdos89` to access the library. On a Linux host with Bubblewrap configured, run `lake comparator --config comparator.json` to compare the statements and replay the exported proofs.
 
-```sh
-lake env lean -j3 -s65536 standalone/Proof.lean
-```
+For the full mechanical preflight, open [Actions → Palomar preflight](https://github.com/Leeham06972452/erdos-89/actions/workflows/palomar.yml), select **Run workflow** and choose the applicable relationship to the project. The [workflow](.github/workflows/palomar.yml) uses Palomar's pinned verifier with read-only repository permissions. It checks the selected commit without registering it.
 
-[Proof.lean](standalone/Proof.lean) imports only Mathlib. It declares `Erdos89Check.target` before introducing any project definitions. After the proof and axiom checks, Lean checks that `Erdos89.erdos_89` inhabits this original target. This route requires no compiled project modules.
+The [Palomar submission form](https://submit.palomar-registry.org/) takes the repository URL, the full commit SHA verified by the preflight, and `comparator.json`. The project is at the repository root and the metadata is [formalization.yaml](formalization.yaml).
 
-### Modular build
-
-```sh
-lake build Erdos89
-lake env lean -s65536 Audit.lean
-```
-
-Use `import Erdos89` to access the results from other Lean files. The modular sources are the editable version. Run `python3 standalone/assemble.py` to check that the single-file version matches them. Add `--write` to regenerate it after edits, then rerun Lean.
+The [earlier single-file proof](https://github.com/Leeham06972452/erdos-89/blob/9b4da5d0e302d8753bc60bfbcbfda4f76f165882/standalone/Proof.lean) remains available with its Lean 4.33.1 toolchain in Git history.
 
 ## Reading the proof
 
@@ -80,7 +81,11 @@ For the sieve in step C, [WindowSpectrum](Erdos89/WindowSpectrum.lean) separates
 
 ## Paper and credits
 
-The manuscript, *A proof of the planar Erdős distinct distances conjecture*, lists Liam Price as author. Its AI disclosure on page 113 credits GPT-6.3 Astra with the result and preparation of the manuscript. OpenAI Codex was used for the Lean formalisation and verification.
+[Erdős (1946)](https://doi.org/10.1080/00029890.1946.11991674) posed the question and gave the square-grid example. [Guth and Katz (2015)](https://doi.org/10.4007/annals.2015.181.1.2) proved a lower bound of order $n/\log n$. The result formalised here improves that lower bound by a factor of $\sqrt{\log n}$ and matches the grid up to constants. The scope is the planar problem. The results give no optimal constant or description of all extremisers. Novelty and priority have not been independently established.
+
+The [Hexagon manuscript](https://hexagonmath.org/2612.03581v1), *A proof of the planar Erdős distinct distances conjecture*, lists Liam Price as contributor. The [local paper](paper/89-proof.pdf) has a revised disclosure on page 113. It credits GPT-6.3 Astra with the result and preparation of the manuscript. Liam Price directed the work and maintains this repository. OpenAI Codex continued an existing Lean development, completed the proof and prepared the verification files. No independent human mathematical review is claimed.
+
+The formalisation proves the stated conclusions. Some intermediate estimates and arguments differ from the paper. The [metadata](formalization.yaml) records the scope, prior work, automation and review status.
 
 The project incorporates two developments adapted from [open-math-agents at the pinned source revision](https://github.com/lefttosolve2/open-math-agents/tree/a3c0a846f03c683d26c9a163a5392861cf84d3c1).
 

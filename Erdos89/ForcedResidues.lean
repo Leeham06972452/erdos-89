@@ -1,4 +1,8 @@
-import Erdos89.PileTest
+module
+
+public import Erdos89.PileTest
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

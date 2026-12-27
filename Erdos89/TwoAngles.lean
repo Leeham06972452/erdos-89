@@ -1,4 +1,8 @@
-import Erdos89.LumpCover
+module
+
+public import Erdos89.LumpCover
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

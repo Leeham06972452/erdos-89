@@ -1,4 +1,8 @@
-import Erdos89.Integral
+module
+
+public import Erdos89.Integral
+
+@[expose] public section
 
 /-!
 # Packing the integral lattice

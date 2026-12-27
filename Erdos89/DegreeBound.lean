@@ -1,4 +1,8 @@
-import Erdos89.CompactGraph
+module
+
+public import Erdos89.CompactGraph
+
+@[expose] public section
 
 noncomputable section
 open MeasureTheory Filter Set Metric

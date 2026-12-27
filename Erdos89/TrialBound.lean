@@ -1,4 +1,8 @@
-import Erdos89.ProductChannel
+module
+
+public import Erdos89.ProductChannel
+
+@[expose] public section
 
 noncomputable section
 open MeasureTheory Filter Set Metric
@@ -435,7 +439,7 @@ theorem many_axes (F : Finset α) (p : α → ι → ℤ) (hi : Function.Injecti
       (fun _ hz => Fintype.mem_piFinset.mpr fun _ => Finset.mem_image_of_mem _ hz) hi.injOn
   apply le_trans (Nat.cast_le.mpr hc)
   rw [Fintype.card_piFinset,Nat.cast_prod,← Finset.card_univ,← Finset.prod_const]
-  apply Finset.prod_le_prod (fun _ _ => Nat.cast_nonneg _)
+  apply Finset.prod_le_prod₀ (fun _ _ => Nat.cast_nonneg _)
   intro i _
   apply int_diameter _ hr
   intro a ha b hb

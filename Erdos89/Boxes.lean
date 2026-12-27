@@ -1,4 +1,8 @@
-import Erdos89.Basic
+module
+
+public import Erdos89.Basic
+
+@[expose] public section
 
 /-!
 # The number fields and boxes in the reduction

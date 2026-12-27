@@ -1,4 +1,8 @@
-import Erdos89.WaveStability
+module
+
+public import Erdos89.WaveStability
+
+@[expose] public section
 
 noncomputable section
 open MeasureTheory Filter Set Metric

@@ -1,4 +1,8 @@
-import Erdos89.AffineGrid
+module
+
+public import Erdos89.AffineGrid
+
+@[expose] public section
 
 /-!
 # The change of order in an affine comparison

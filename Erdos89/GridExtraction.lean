@@ -1,5 +1,9 @@
-import Erdos89.RichCells
-import Erdos89.LongSide
+module
+
+public import Erdos89.RichCells
+public import Erdos89.LongSide
+
+@[expose] public section
 
 /-!
 # A large set of uniformly populated labels with small doubling

@@ -1,4 +1,8 @@
-import Erdos89.PulseEstimate
+module
+
+public import Erdos89.PulseEstimate
+
+@[expose] public section
 
 noncomputable section
 open MeasureTheory Filter Set Metric

@@ -1,5 +1,9 @@
-import Erdos89.Successive
-import Erdos89.Chang
+module
+
+public import Erdos89.Successive
+public import Erdos89.Chang
+
+@[expose] public section
 
 /-!
 # Phases of characters

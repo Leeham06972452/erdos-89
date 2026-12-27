@@ -1,4 +1,8 @@
-import Erdos89.Incidence
+module
+
+public import Erdos89.Incidence
+
+@[expose] public section
 
 /-!
 # Rich motions for sparse sets of matches

@@ -1,4 +1,8 @@
-import Erdos89.WallBudget
+module
+
+public import Erdos89.WallBudget
+
+@[expose] public section
 
 noncomputable section
 open Finset MvPolynomial
@@ -84,8 +88,8 @@ theorem polynomial_bisection_of_odd_zero {m r : ℕ} (θ : τ → Fin r → ℝ)
     rw [neg] at h
     simpa [w] using bisected_of_equal (S j) (w v) (sub_eq_zero.mp h)
 
-private abbrev Coord := Fin 3 → ℝ
-private abbrev Poly₃ := MvPolynomial (Fin 3) ℝ
+abbrev Coord := Fin 3 → ℝ
+abbrev Poly₃ := MvPolynomial (Fin 3) ℝ
 
 /-- Use monomials whose three exponents are each at most d. -/
 theorem polynomial_ham_sandwich {m d r : ℕ} (θ : τ → Fin r → ℝ) (bu : OddZero m) (hm : m < (d+1)^r)

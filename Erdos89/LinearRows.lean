@@ -1,4 +1,8 @@
-import Erdos89.CommonSet
+module
+
+public import Erdos89.CommonSet
+
+@[expose] public section
 
 /-!
 # Linear combinations of affine coordinates

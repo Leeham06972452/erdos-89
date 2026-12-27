@@ -1,4 +1,8 @@
-import Erdos89.GridError
+module
+
+public import Erdos89.GridError
+
+@[expose] public section
 
 /-!
 # Common grid error bounds for the plane

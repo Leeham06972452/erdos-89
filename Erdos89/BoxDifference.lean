@@ -1,4 +1,8 @@
-import Erdos89.DisplacementList
+module
+
+public import Erdos89.DisplacementList
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

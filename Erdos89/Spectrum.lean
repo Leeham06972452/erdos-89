@@ -1,4 +1,8 @@
-import Erdos89.Frequencies
+module
+
+public import Erdos89.Frequencies
+
+@[expose] public section
 
 /-!
 # Smoothing away the small Fourier coefficients with a walk

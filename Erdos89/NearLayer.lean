@@ -1,4 +1,8 @@
-import Erdos89.AxisAction
+module
+
+public import Erdos89.AxisAction
+
+@[expose] public section
 
 /-!
 # Scaling an entire layer to absorb a coefficient bound

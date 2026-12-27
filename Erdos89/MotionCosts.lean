@@ -1,4 +1,8 @@
-import Erdos89.Selective
+module
+
+public import Erdos89.Selective
+
+@[expose] public section
 
 /-!
 # Costs of exceptional comparisons

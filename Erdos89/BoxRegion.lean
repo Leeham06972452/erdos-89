@@ -1,4 +1,8 @@
-import Erdos89.ManyRectangles
+module
+
+public import Erdos89.ManyRectangles
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

@@ -1,4 +1,8 @@
-import Erdos89.DigitVolume
+module
+
+public import Erdos89.DigitVolume
+
+@[expose] public section
 
 /-!
 # Diameter propagation for the terminal grid
@@ -205,7 +209,7 @@ theorem terminal_tracks (h : Large N q C) (hs : Size q ι) (hf : f ∈ rows I)
     refine ⟨Nat.cast_nonneg _,(Nat.cast_le.mpr (card_le_card hu)).trans ?_⟩
     rw [Fintype.card_piFinset,Nat.cast_prod]
     apply le_trans (b := ∏ _b : B, exp (level q 158))
-    · exact prod_le_prod (fun _ _ => Nat.cast_nonneg _)
+    · exact prod_le_prod₀ (fun _ _ => Nat.cast_nonneg _)
         (fun b _ => (hh _ (hB b.property)).le)
     rw [prod_const,card_univ,Fintype.card_coe]
     apply (pow_le_pow_right₀ (one_le_exp_iff.mpr (level_pos _ _).le) hk).trans

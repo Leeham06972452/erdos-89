@@ -1,4 +1,8 @@
-import Erdos89.BoundedOutliers
+module
+
+public import Erdos89.BoundedOutliers
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

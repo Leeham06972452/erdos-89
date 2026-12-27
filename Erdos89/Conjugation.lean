@@ -1,4 +1,8 @@
-import Erdos89.Principal
+module
+
+public import Erdos89.Principal
+
+@[expose] public section
 
 /-!
 # Conjugation and prime exponents

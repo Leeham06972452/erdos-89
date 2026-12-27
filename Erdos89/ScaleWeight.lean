@@ -1,4 +1,8 @@
-import Erdos89.InvariantIdeal
+module
+
+public import Erdos89.InvariantIdeal
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

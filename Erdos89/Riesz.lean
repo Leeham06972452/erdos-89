@@ -1,4 +1,8 @@
-import Erdos89.SpectrumControl
+module
+
+public import Erdos89.SpectrumControl
+
+@[expose] public section
 
 /-!
 # A square of a product of dissociated characters

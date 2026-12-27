@@ -1,4 +1,8 @@
-import Erdos89.MedianGrid
+module
+
+public import Erdos89.MedianGrid
+
+@[expose] public section
 
 /-!
 # Discarding very small cells at the median scale

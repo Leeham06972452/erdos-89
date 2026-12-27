@@ -1,5 +1,9 @@
-import Erdos89.Spread
-import Erdos89.Partition
+module
+
+public import Erdos89.Spread
+public import Erdos89.Partition
+
+@[expose] public section
 
 /-!
 # A partition detecting a prescribed slope

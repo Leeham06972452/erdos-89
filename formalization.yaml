@@ -1,0 +1,145 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Erdős problem 89 — Distinct distances in the Euclidean plane"
+  description: >-
+    For every set of n ≥ 2 points in the Euclidean plane, the number of
+    different positive distances is at least c n / √(log n), with one
+    absolute constant c > 0. This holds without any restriction on the
+    configuration. Combining this lower bound with the square-grid upper
+    bound gives the order of growth Θ(n / √(log n)) for the minimum over
+    all n-point sets. The formalisation proves both the uniform bound and
+    the two-sided asymptotic statement.
+  authors: ["Liam Price"]
+  responsible_maintainers: ["Liam Price"]
+  license: Apache-2.0
+
+classification:
+  arxiv: [math.CO, math.MG, math.NT]
+  msc2020: ["52C10", "11B30", "11N36", "94A17"]
+
+sources:
+  - title: "A proof of the planar Erdős distinct distances conjecture"
+    authors: ["Liam Price"]
+    id: https://hexagonmath.org/2612.03581v1
+    type: paper
+    location: "Theorem 1.1 and the square-grid discussion in Section 1"
+    relationship: formalizes
+    note: >-
+      Price is the named contributor. The disclosure credits GPT-6.3 Astra
+      with the mathematical result and manuscript. The repository includes
+      a local version of the paper with a revised disclosure.
+  - title: "On sets of distances of n points"
+    authors: ["Paul Erdős"]
+    id: https://doi.org/10.1080/00029890.1946.11991674
+    type: paper
+    location: "American Mathematical Monthly 53 (1946), 248–250"
+    relationship: background
+    note: "Original question and square-lattice example."
+  - title: "Erdős Problems, problem 89"
+    id: https://www.erdosproblems.com/89
+    type: other
+    contributors:
+      - name: "Paul Erdős"
+        role: problem-proposer
+    relationship: background
+    note: "Problem number and extremal formulation."
+  - title: "On the Erdős distinct distances problem in the plane"
+    authors: ["Larry Guth", "Nets Hawk Katz"]
+    id: https://doi.org/10.4007/annals.2015.181.1.2
+    type: paper
+    location: "Annals of Mathematics 181 (2015), 155–190"
+    relationship: background
+    note: >-
+      The earlier n / log n bound and the incidence estimates used in the
+      proof. The Lean development adapts an existing formalisation of
+      these estimates, including a version for sparse families of lines.
+
+related_formalizations:
+  - id: https://github.com/lefttosolve2/open-math-agents/tree/a3c0a846f03c683d26c9a163a5392861cf84d3c1
+    relationship: adapts
+    note: >-
+      Erdos89/External/GuthKatz.lean adapts the incidence development by
+      Ali Uyar and contributors, including bUbUsHeD and @marcusbuffett.
+      Erdos89/External/Grid.lean adapts the grid bound credited to @JaviSoto.
+      Both files identify their upstream paths and changes.
+  - id: https://github.com/mario-ullrich/Lean-ContMeasurements/tree/79a7bed5c4335dcef05ed8c2b5da0b7285e37c9c
+    relationship: builds-on
+    note: >-
+      The incidence development incorporates Borsuk–Ulam material adapted
+      from Mario Ullrich's work.
+  - id: https://github.com/Leeham06972452/erdos-89/tree/9b4da5d0e302d8753bc60bfbcbfda4f76f165882
+    relationship: supersedes
+    note: >-
+      Earlier Lean 4.33.1 version of this same project. The current version
+      ports the modular proof and adds independent statement comparison.
+
+status:
+  scope: >-
+    Theorem 1.1 and the matching order of growth. The two deliberate
+    placeholders in Challenge.lean are excluded from the proof counts.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+  main_results:
+    - declaration: Erdos89.planar_distinct_distances
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+      literature_dependencies: []
+    - declaration: Erdos89.minimal_distinct_distances_theta
+      file: Solution.lean
+      sorry_count: 0
+      axioms: [propext, Classical.choice, Quot.sound]
+      comparator_config: comparator.json
+      literature_dependencies: []
+
+automation:
+  methods:
+    - method: agent
+      models: ["GPT-6.3 Astra"]
+      framework: OpenAI Codex
+      tool_setup: "Mathematical argument and source manuscript, as disclosed in the paper."
+    - method: agent
+      models: ["GPT-6"]
+      framework: OpenAI Codex
+      tool_setup: >-
+        Continued an existing Lean development, completed the proof, ran
+        checks with Lean and Lake, and prepared the Palomar comparison.
+  notes: >-
+    Liam Price directed the project and maintains the repository. AI systems
+    produced the mathematical argument and undertook the Lean work, with the
+    prior formal contributions credited above. The model for every earlier
+    Lean editing session has not been independently established.
+
+fidelity:
+  divergences: >-
+    The first statement counts the set of distinct positive real lengths
+    exactly as in the paper. The second uses finite sets and an infimum in
+    the natural numbers. Both formulations use the Euclidean metric. The
+    formal proof changes some intermediate estimates and establishes the
+    matching upper bound separately. Its scope excludes a line-by-line
+    verification of the manuscript, an explicit optimal constant and a
+    classification of extremisers.
+
+review:
+  status: self-assessed
+  notes: >-
+    The development was checked as part of the same AI-assisted project.
+    No independent human mathematical review or claim of priority is reported.
+
+alignment:
+  namespace: Erdos89
+  statements:
+    - source: "Theorem 1.1"
+      lean: Erdos89.planar_distinct_distances
+      module: Solution
+      status: proved
+      note: "The condition n ≥ 2 and the positive value of P.ncard imply finiteness."
+    - source: "Order of growth from Theorem 1.1 and the square grid"
+      lean: Erdos89.minimal_distinct_distances_theta
+      module: Solution
+      status: proved
+      note: "The comparison is at infinity, so values at n = 0 and n = 1 do not enter it."

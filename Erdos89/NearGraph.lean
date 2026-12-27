@@ -1,4 +1,8 @@
-import Erdos89.SplitGraphs
+module
+
+public import Erdos89.SplitGraphs
+
+@[expose] public section
 
 noncomputable section
 open MeasureTheory Filter Set Metric

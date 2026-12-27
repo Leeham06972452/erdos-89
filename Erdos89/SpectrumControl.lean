@@ -1,4 +1,8 @@
-import Erdos89.Spectrum
+module
+
+public import Erdos89.Spectrum
+
+@[expose] public section
 
 /-!
 # A neighborhood of zero in four differences

@@ -1,5 +1,9 @@
-import Erdos89.FractionalModel
-import Erdos89.DegreeBound
+module
+
+public import Erdos89.FractionalModel
+public import Erdos89.DegreeBound
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

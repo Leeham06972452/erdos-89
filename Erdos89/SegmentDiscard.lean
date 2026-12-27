@@ -1,4 +1,8 @@
-import Erdos89.ReadMask
+module
+
+public import Erdos89.ReadMask
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

@@ -1,6 +1,10 @@
-import Erdos89.Cap
-import Erdos89.Disk
-import Erdos89.DegreeReduction
+module
+
+public import Erdos89.Cap
+public import Erdos89.Disk
+public import Erdos89.DegreeReduction
+
+@[expose] public section
 
 /-!
 # Parameters in the affine-coordinate estimate

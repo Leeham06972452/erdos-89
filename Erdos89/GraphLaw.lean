@@ -1,4 +1,8 @@
-import Erdos89.OffsetDensity
+module
+
+public import Erdos89.OffsetDensity
+
+@[expose] public section
 
 /-!
 # Counting the tests needed to identify a conditional law

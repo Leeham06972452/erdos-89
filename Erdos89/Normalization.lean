@@ -1,4 +1,8 @@
-import Erdos89.NormalizationCost
+module
+
+public import Erdos89.NormalizationCost
+
+@[expose] public section
 
 /-!
 # Affine normalization and small disks at all intermediate scales

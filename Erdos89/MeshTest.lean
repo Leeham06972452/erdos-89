@@ -1,4 +1,8 @@
-import Erdos89.FrameSize
+module
+
+public import Erdos89.FrameSize
+
+@[expose] public section
 
 /-!
 # Transporting estimates to an adapted grid

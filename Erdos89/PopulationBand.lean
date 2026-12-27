@@ -1,4 +1,8 @@
-import Erdos89.LabelAction
+module
+
+public import Erdos89.LabelAction
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

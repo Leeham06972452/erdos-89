@@ -1,5 +1,9 @@
-import Erdos89.PrimitiveSheets
-import Erdos89.SieveWeights
+module
+
+public import Erdos89.PrimitiveSheets
+public import Erdos89.SieveWeights
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter NumberField

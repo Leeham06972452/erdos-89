@@ -1,4 +1,8 @@
-import Erdos89.PairReading
+module
+
+public import Erdos89.PairReading
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

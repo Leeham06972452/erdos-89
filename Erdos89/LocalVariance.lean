@@ -1,4 +1,8 @@
-import Erdos89.RayActions
+module
+
+public import Erdos89.RayActions
+
+@[expose] public section
 
 noncomputable section
 open Finset Real
@@ -361,7 +365,7 @@ lemma Bands.local_diag (d : Bands H I V c T n) (p : Space F × Space F)
     · simp [ker,h,diagAt,delta]
     · rw [ker,if_neg h,countAt,ways]
       exact Nat.cast_nonneg _
-  refine prod_le_prod (fun i _ => hi i) fun i _ => ?_
+  refine prod_le_prod₀ (fun i _ => hi i) fun i _ => ?_
   by_cases h' : i ∈ I
   · rw [ker,if_pos h',diagAt,(d.on _ h').line.card]
     simp only [delta,if_true,mul_one]

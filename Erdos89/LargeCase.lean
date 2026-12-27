@@ -1,4 +1,8 @@
-import Erdos89.CommonModel
+module
+
+public import Erdos89.CommonModel
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

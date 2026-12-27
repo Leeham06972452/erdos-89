@@ -1,4 +1,8 @@
-import Erdos89.Valence
+module
+
+public import Erdos89.Valence
+
+@[expose] public section
 
 /-!
 # Pushing counts forward and comparing products

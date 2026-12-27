@@ -1,4 +1,8 @@
-import Erdos89.DenominatorSum
+module
+
+public import Erdos89.DenominatorSum
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

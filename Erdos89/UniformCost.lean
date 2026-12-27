@@ -1,4 +1,8 @@
-import Erdos89.Heights
+module
+
+public import Erdos89.Heights
+
+@[expose] public section
 
 /-!
 # Summation of the costs of a simultaneous grid

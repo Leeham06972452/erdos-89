@@ -1,4 +1,8 @@
-import Erdos89.ListPatterns
+module
+
+public import Erdos89.ListPatterns
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

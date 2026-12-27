@@ -1,4 +1,8 @@
-import Erdos89.SumSupport
+module
+
+public import Erdos89.SumSupport
+
+@[expose] public section
 
 /-!
 # The cost of less frequent sums

@@ -1,4 +1,8 @@
-import Erdos89.GridBudget
+module
+
+public import Erdos89.GridBudget
+
+@[expose] public section
 
 /-!
 # A grid picked by a median radius

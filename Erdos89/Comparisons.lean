@@ -1,4 +1,8 @@
-import Erdos89.Basic
+module
+
+public import Erdos89.Basic
+
+@[expose] public section
 
 /-!
 # Equal-color comparisons and the law of §2.2

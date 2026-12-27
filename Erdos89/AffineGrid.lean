@@ -1,4 +1,8 @@
-import Erdos89.GridLabels
+module
+
+public import Erdos89.GridLabels
+
+@[expose] public section
 
 /-!
 # Cell valence for a bi-Lipschitz affine action

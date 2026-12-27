@@ -1,4 +1,8 @@
-import Erdos89.Decode
+module
+
+public import Erdos89.Decode
+
+@[expose] public section
 
 /-!
 # Ordered layers of real rows

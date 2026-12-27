@@ -1,4 +1,8 @@
-import Erdos89.NormalizeLabels
+module
+
+public import Erdos89.NormalizeLabels
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

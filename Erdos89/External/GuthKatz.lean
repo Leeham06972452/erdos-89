@@ -1,3 +1,5 @@
+module
+
 /-
 Adapted locally from lefttosolve2/open-math-agents, Apache-2.0, see LICENSE.
 Source revision a3c0a846f03c683d26c9a163a5392861cf84d3c1
@@ -7,7 +9,9 @@ Changes for this project: import Mathlib directly, expose the rich point and
 energy estimates, generalize the polynomial partition induction to sparse
 subsets of the Elekes–Sharir lines with an effective size parameter, omit the final asymptotic deduction and use Point explicitly.
 -/
-import Mathlib
+public import Mathlib
+
+@[expose] public section
 
 /-! The Elekes–Sharir lines in coordinates (height, twice center-x, twice center-y).
 We use the reduction and finite Cauchy–Schwarz argument from the OMA Erdős 89
@@ -364,8 +368,8 @@ end OMA
 namespace OMA
 open Finset MvPolynomial
 open scoped Classical
-private abbrev Coord := Fin 3 → ℝ
-private abbrev Poly₃ := MvPolynomial (Fin 3) ℝ
+abbrev Coord := Fin 3 → ℝ
+abbrev Poly₃ := MvPolynomial (Fin 3) ℝ
 
 /-- Use monomials whose three exponents are each at most d. -/
 theorem polynomial_ham_sandwich {m d r : ℕ} (bu : OddZero m) (hm : m < (d+1)^r)
@@ -525,7 +529,7 @@ theorem line_wall_alternative {r : ℕ} (P : MvPolynomial (Fin r) ℝ) (a v : Fi
     conv_lhs => rw [P.as_sum, map_sum]
     apply Polynomial.natDegree_sum_le_of_forall_le
     intro s hs
-    change (eval₂Hom Polynomial.C f (monomial s (coeff s P))).natDegree ≤ _
+    change (eval₂Hom Polynomial.C f (monomial s (P.coeff s))).natDegree ≤ _
     rw [eval₂Hom_monomial]
     apply Polynomial.natDegree_mul_le.trans
     rw [Polynomial.natDegree_C, zero_add]
@@ -931,7 +935,8 @@ theorem surface_line_cap (P : MvPolynomial (Fin 3) ℝ) (hp : P ≠ 0) (A : Fins
       P.totalDegree * (2*A.card) := by
   classical
   let Q := MvPolynomial.map Complex.ofRealHom P
-  have hn : Q ≠ 0 := (map_injective _ Complex.ofReal_injective).ne (by simpa using hp)
+  have hn : Q ≠ 0 := by
+    simpa only [Q, map_zero] using (MvPolynomial.map_injective Complex.ofRealHom Complex.ofReal_injective).ne hp
   have hd : Q.totalDegree ≤ P.totalDegree := by
     unfold Q
     rw [map_eq_eval₂Hom_C_comp]
@@ -958,9 +963,9 @@ namespace OMA
 open Finset MvPolynomial
 open scoped Classical
 
-private def base (q : Pair) : Coord := ![0,(esLine q.1 q.2).x,(esLine q.1 q.2).y]
-private def dir (q : Pair) : Coord := ![1,(esLine q.1 q.2).u,(esLine q.1 q.2).v]
-private def onLine (x : Coord) (q : Pair) : Prop :=
+def base (q : Pair) : Coord := ![0,(esLine q.1 q.2).x,(esLine q.1 q.2).y]
+def dir (q : Pair) : Coord := ![1,(esLine q.1 q.2).u,(esLine q.1 q.2).v]
+def onLine (x : Coord) (q : Pair) : Prop :=
   ∃ t : ℝ, x = (fun j ↦ base q j + t*dir q j)
 private theorem param (q : Pair) (t : ℝ) :
     (fun j ↦ base q j + t*dir q j) = (esLine q.1 q.2).coords t := by

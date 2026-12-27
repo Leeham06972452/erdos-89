@@ -1,4 +1,8 @@
-import Erdos89.Relative
+module
+
+public import Erdos89.Relative
+
+@[expose] public section
 
 /-!
 # An exclusion estimate for large radial gaps

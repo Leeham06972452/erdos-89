@@ -1,4 +1,8 @@
-import Erdos89.WitnessCells
+module
+
+public import Erdos89.WitnessCells
+
+@[expose] public section
 
 /-!
 # Removing motions that are sparse on a specified set

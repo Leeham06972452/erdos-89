@@ -1,4 +1,8 @@
-import Erdos89.SieveBlocks
+module
+
+public import Erdos89.SieveBlocks
+
+@[expose] public section
 
 /-!
 # Counting by the centered expansion
@@ -125,7 +129,7 @@ theorem moments_scale [DecidableEq ι] (ht : ∀ i ∈ B, 0 ≤ 2*t i ∧ 2*t i 
     obtain ⟨j,hj⟩ := nonempty_iff_ne_empty.mpr hs
     calc
       _ ≤ ∏ i ∈ ({j} : Finset ι), 2*t i :=
-        prod_le_prod_of_subset_of_le_one (singleton_subset_iff.mpr hj)
+        prod_le_prod_of_subset_of_le_one₀ (singleton_subset_iff.mpr hj)
           (fun i hi => (ht i (hsub hi)).1) (fun i hi _ => (ht i (hsub hi)).2.trans hd')
       _ ≤ _ := by rw [prod_singleton]; exact (ht j (hsub hj)).2
   have he (x : X) : term (fun i x => 2*t i * K i x) s x =

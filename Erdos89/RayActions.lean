@@ -1,4 +1,8 @@
-import Erdos89.FullDirection
+module
+
+public import Erdos89.FullDirection
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

@@ -1,5 +1,9 @@
-import Erdos89.ScaleLists
-import Erdos89.OppositeGrid
+module
+
+public import Erdos89.ScaleLists
+public import Erdos89.OppositeGrid
+
+@[expose] public section
 
 /-!
 # Gridding a single affine coordinate

@@ -1,4 +1,8 @@
-import Erdos89.PrimeAbundance
+module
+
+public import Erdos89.PrimeAbundance
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

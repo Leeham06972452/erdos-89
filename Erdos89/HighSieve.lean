@@ -1,4 +1,8 @@
-import Erdos89.SheetSieve
+module
+
+public import Erdos89.SheetSieve
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

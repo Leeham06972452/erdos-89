@@ -1,4 +1,8 @@
-import Erdos89.Volumetric
+module
+
+public import Erdos89.Volumetric
+
+@[expose] public section
 
 /-!
 # A flag of subspaces for successive radii

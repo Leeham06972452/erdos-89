@@ -1,4 +1,8 @@
-import Erdos89.PacketTrials
+module
+
+public import Erdos89.PacketTrials
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

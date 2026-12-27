@@ -1,4 +1,8 @@
-import Erdos89.Riesz
+module
+
+public import Erdos89.Riesz
+
+@[expose] public section
 
 /-!
 # A tilt on the large spectrum
@@ -88,7 +92,7 @@ theorem riesz_lower (hT : T.Nonempty) {S : Finset (AddChar G ℂ)} (hs : S ⊆ s
   apply sum_le_sum
   intro x _
   rw [Real.exp_sum,riesz,norm_prod,← prod_pow]
-  apply prod_le_prod (fun _ _ => (Real.exp_pos _).le)
+  apply prod_le_prod₀ (fun _ _ => (Real.exp_pos _).le)
   intro χ _
   exact tilt_exp (by rw [norm_mul,AddChar.norm_apply,mul_one]; exact tilt_norm hT χ)
 

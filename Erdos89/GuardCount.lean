@@ -1,4 +1,8 @@
-import Erdos89.LocalVariance
+module
+
+public import Erdos89.LocalVariance
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

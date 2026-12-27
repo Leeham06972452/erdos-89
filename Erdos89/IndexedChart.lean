@@ -1,4 +1,8 @@
-import Erdos89.BoxDifference
+module
+
+public import Erdos89.BoxDifference
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter
@@ -344,7 +348,7 @@ theorem clear_progression (rm : Room P F H) (ch : Chart P ι) :
   refine ⟨∏ i, q i,Finset.prod_pos (fun _ _ => hq _),?_,
     fun i => multiply_more (he i) (dvd_prod_of_mem _ (mem_univ _))⟩
   rw [Nat.cast_prod,exp_nat_mul,← card_univ,← prod_const]
-  exact prod_le_prod (fun _ _ => Nat.cast_nonneg _) (fun i _ => hq' i)
+  exact prod_le_prod₀ (fun _ _ => Nat.cast_nonneg _) (fun i _ => hq' i)
 
 
 end Rebox
@@ -451,7 +455,7 @@ theorem den_limit : (q.offsetDen:ℝ) ≤ exp (big 0.00001 X * exp (3*old X)) :=
   have h := exp_le_exp.mpr (mul_le_mul_of_nonneg_right q.cover (exp_pos (3*old X)).le)
   apply le_trans _ h
   rw [offsetDen,Nat.cast_prod,exp_nat_mul,← prod_const]
-  exact prod_le_prod (fun _ _ => Nat.cast_nonneg _) (fun _ hx =>
+  exact prod_le_prod₀ (fun _ _ => Nat.cast_nonneg _) (fun _ hx =>
     q.ctx.room.den_le _ (q.chart.offsets hx))
 
 theorem in_set (hm : ∀ i, q.chart.β i ∈ multiples F m) :

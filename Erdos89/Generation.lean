@@ -1,5 +1,9 @@
-import Erdos89.FieldLines
-import Erdos89.Asymptotics
+module
+
+public import Erdos89.FieldLines
+public import Erdos89.Asymptotics
+
+@[expose] public section
 
 /-!
 # Generating the coordinate field

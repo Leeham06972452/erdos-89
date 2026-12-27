@@ -1,4 +1,8 @@
-import Erdos89.ProjectedCells
+module
+
+public import Erdos89.ProjectedCells
+
+@[expose] public section
 
 /-!
 # Small clusters after a change of units

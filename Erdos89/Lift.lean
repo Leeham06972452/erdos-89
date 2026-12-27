@@ -1,5 +1,9 @@
-import Erdos89.Welch
-import Erdos89.Motions
+module
+
+public import Erdos89.Welch
+public import Erdos89.Motions
+
+@[expose] public section
 
 /-!
 # Polynomial coordinates on a complex affine graph

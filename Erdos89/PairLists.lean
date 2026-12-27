@@ -1,4 +1,8 @@
-import Erdos89.MaxProjection
+module
+
+public import Erdos89.MaxProjection
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

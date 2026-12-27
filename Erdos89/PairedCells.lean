@@ -1,4 +1,8 @@
-import Erdos89.MassMismatch
+module
+
+public import Erdos89.MassMismatch
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

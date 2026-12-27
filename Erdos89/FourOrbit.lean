@@ -1,4 +1,8 @@
-import Erdos89.NearLayer
+module
+
+public import Erdos89.NearLayer
+
+@[expose] public section
 
 /-!
 # Splitting two conjugate eigenvalue lists

@@ -1,4 +1,8 @@
-import Erdos89.RealGrid
+module
+
+public import Erdos89.RealGrid
+
+@[expose] public section
 
 /-!
 # A uniform sample of comparisons with light match marginals

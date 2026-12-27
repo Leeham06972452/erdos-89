@@ -1,4 +1,8 @@
-import Erdos89.LabelRigidity
+module
+
+public import Erdos89.LabelRigidity
+
+@[expose] public section
 
 /-!
 # Independence forces complementarity even for a limit of varying projections

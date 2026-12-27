@@ -1,4 +1,8 @@
-import Erdos89.CenterAll
+module
+
+public import Erdos89.CenterAll
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

@@ -1,4 +1,8 @@
-import Erdos89.TrialBound
+module
+
+public import Erdos89.TrialBound
+
+@[expose] public section
 
 noncomputable section
 open MeasureTheory Filter Set Metric

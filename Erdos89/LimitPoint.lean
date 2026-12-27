@@ -1,4 +1,8 @@
-import Erdos89.IndependentRows
+module
+
+public import Erdos89.IndependentRows
+
+@[expose] public section
 
 /-!
 # Passing probability laws to a limit

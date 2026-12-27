@@ -1,4 +1,8 @@
-import Erdos89.ChooseStep
+module
+
+public import Erdos89.ChooseStep
+
+@[expose] public section
 
 /-!
 # Weighted incidences for a family of middle motions

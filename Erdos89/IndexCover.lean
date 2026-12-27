@@ -1,4 +1,8 @@
-import Erdos89.PoorPairs
+module
+
+public import Erdos89.PoorPairs
+
+@[expose] public section
 
 /-!
 # Covers selected by the motion

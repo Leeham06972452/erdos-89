@@ -1,6 +1,10 @@
-import Erdos89.JointTest
+module
 
-import Erdos89.Conjugation
+public import Erdos89.JointTest
+
+public import Erdos89.Conjugation
+
+@[expose] public section
 
 noncomputable section
 open Finset Real NumberField IsDedekindDomain

@@ -1,4 +1,8 @@
-import Erdos89.Gap
+module
+
+public import Erdos89.Gap
+
+@[expose] public section
 
 /-!
 # A common affine normalization

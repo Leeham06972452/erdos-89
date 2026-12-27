@@ -1,4 +1,8 @@
-import Erdos89.MediumMoments
+module
+
+public import Erdos89.MediumMoments
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter NumberField

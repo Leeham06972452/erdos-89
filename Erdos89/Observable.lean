@@ -1,4 +1,8 @@
-import Erdos89.Recondition
+module
+
+public import Erdos89.Recondition
+
+@[expose] public section
 
 /-!
 # Observing a new row through a detectable prefix

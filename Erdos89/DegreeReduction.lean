@@ -1,4 +1,8 @@
-import Erdos89.Separate
+module
+
+public import Erdos89.Separate
+
+@[expose] public section
 
 /-!
 # From the simultaneous incidence obstruction to the degree bound

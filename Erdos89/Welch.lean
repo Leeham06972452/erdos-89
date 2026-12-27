@@ -1,4 +1,8 @@
-import Erdos89.Isotropy
+module
+
+public import Erdos89.Isotropy
+
+@[expose] public section
 
 /-!
 # The Welch bound for lists of vectors on a subspace

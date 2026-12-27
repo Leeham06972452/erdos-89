@@ -1,4 +1,8 @@
-import Erdos89.CorrGroup
+module
+
+public import Erdos89.CorrGroup
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

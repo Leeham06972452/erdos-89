@@ -1,4 +1,8 @@
-import Erdos89.HeavyCost
+module
+
+public import Erdos89.HeavyCost
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

@@ -1,4 +1,8 @@
-import Erdos89.ListCharge
+module
+
+public import Erdos89.ListCharge
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

@@ -1,4 +1,8 @@
-import Erdos89.SmoothException
+module
+
+public import Erdos89.SmoothException
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

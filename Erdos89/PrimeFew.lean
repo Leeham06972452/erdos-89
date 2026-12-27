@@ -1,4 +1,8 @@
-import Erdos89.SegmentDiscard
+module
+
+public import Erdos89.SegmentDiscard
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

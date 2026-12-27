@@ -1,4 +1,8 @@
-import Erdos89.RosterPayment
+module
+
+public import Erdos89.RosterPayment
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

@@ -1,5 +1,9 @@
-import Erdos89.PhysicalChart
-import Erdos89.Integral
+module
+
+public import Erdos89.PhysicalChart
+public import Erdos89.Integral
+
+@[expose] public section
 
 noncomputable section
 open Finset Real

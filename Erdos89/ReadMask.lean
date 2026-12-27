@@ -1,4 +1,8 @@
-import Erdos89.DefectCost
+module
+
+public import Erdos89.DefectCost
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter
@@ -39,7 +43,7 @@ variable {𝒯 : Finset (Finset (Place F.K))} {s₀ : Scene P F b X}
 theorem exp_product {α : Type} {T : Finset α} {f : α → ℝ} (hf : ∀ i ∈ T, 0 ≤ f i) :
     ∏ i ∈ T, (1 + f i) ≤ exp (∑ i ∈ T, f i) := by
   rw [exp_sum]
-  refine prod_le_prod (fun _ hi => add_nonneg zero_le_one (hf _ hi)) fun i _ => ?_
+  refine prod_le_prod₀ (fun _ hi => add_nonneg zero_le_one (hf _ hi)) fun i _ => ?_
   rw [add_comm]
   exact add_one_le_exp _
 
@@ -74,7 +78,7 @@ theorem baseprod_inv (T : Finset (Place L₀)) :
 theorem baseprod_le (h : ∀ p ∈ T₀, log (prime p) ≤ Z) :
     (baseprod T₀:ℝ) ≤ exp (T₀.card*Z) := by
   rw [baseprod,Nat.cast_prod,exp_nat_mul,← prod_const]
-  exact prod_le_prod (fun _ _ => by positivity) fun p hp => by
+  exact prod_le_prod₀ (fun _ _ => by positivity) fun p hp => by
     simpa only [exp_log (Counting.rat_pos p)] using exp_le_exp.mpr (h _ hp)
 
 theorem common_mod (ht : Distinct T₀)

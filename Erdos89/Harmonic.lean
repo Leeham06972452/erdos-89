@@ -1,4 +1,8 @@
-import Erdos89.PrimeLog
+module
+
+public import Erdos89.PrimeLog
+
+@[expose] public section
 
 /-!
 # Harmonic sums over integral ideals

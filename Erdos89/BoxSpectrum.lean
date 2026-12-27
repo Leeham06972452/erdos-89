@@ -1,4 +1,8 @@
-import Erdos89.FirstBox
+module
+
+public import Erdos89.FirstBox
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter

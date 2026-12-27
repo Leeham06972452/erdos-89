@@ -1,4 +1,8 @@
-import Erdos89.Retention
+module
+
+public import Erdos89.Retention
+
+@[expose] public section
 
 /-!
 # Popular sums in the retained set

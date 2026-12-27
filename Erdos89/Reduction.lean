@@ -1,4 +1,8 @@
-import Erdos89.Iteration
+module
+
+public import Erdos89.Iteration
+
+@[expose] public section
 
 /-!
 # Reduction of the planar conjecture to the four assertions of §1.2

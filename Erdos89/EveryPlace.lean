@@ -1,4 +1,8 @@
-import Erdos89.ExteriorBound
+module
+
+public import Erdos89.ExteriorBound
+
+@[expose] public section
 
 noncomputable section
 open Finset Real NumberField IsDedekindDomain

@@ -1,4 +1,8 @@
-import Erdos89.InnerDegree
+module
+
+public import Erdos89.InnerDegree
+
+@[expose] public section
 
 noncomputable section
 open Finset Real Filter
